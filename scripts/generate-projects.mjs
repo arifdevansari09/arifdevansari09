@@ -203,7 +203,7 @@ async function main() {
   for (let i = 0; i < cards.length; i += 2) {
     const pair = cards.slice(i, i + 2);
     const imgs = pair.map((c) =>
-      `<a href="https://github.com/${OWNER}/${c.name}"><img src="${c.file}?v=5" width="49.5%" alt="${xmlEsc(`${c.title} — ${c.tag}`)}"></a>`,
+      `<a href="https://github.com/${OWNER}/${c.name}"><img src="${c.file}?v=6" width="49.5%" alt="${xmlEsc(`${c.title} — ${c.tag}`)}"></a>`,
     ).join('');
     rows.push(`<p align="center">\n  ${imgs}\n</p>`);
   }

@@ -1,6 +1,7 @@
 #!/usr/bin/env node
-// Generates assets/contributions.svg — a GitHub-style contribution heatmap
-// (53 weeks x 7 days) in the profile's cream/blue palette.
+// Generates assets/contributions.svg — a large GitHub-style contribution
+// heatmap (53 weeks x 7 days) in the profile's cream/blue palette, with a
+// little snake that crawls through the grid on a loop.
 // Run daily by .github/workflows/update-profile.yml so it always shows fresh data.
 
 import fs from 'node:fs';
@@ -74,14 +75,17 @@ const b = busiest.date ? new Date(`${busiest.date}T00:00:00Z`) : null;
 const busiestLabel = b ? `${MONTHS[b.getUTCMonth()]} ${b.getUTCDate()}` : '—';
 
 // ---------- render ----------
-const W = 980, H = 112;
-const X0 = 14, Y0 = 38;
-const CELL_W = 14.5, CELL_H = 7.2, COL_PITCH = 18, ROW_PITCH = 9.4;
+const W = 980, H = 198;
+const X0 = 24, Y0 = 64;
+const CELL = 14.6, COL_PITCH = 17.6, ROW_PITCH = 16.8;
+const ROWS = 7;
 const LEVELS = ['#EAE4D7', '#C7D7FB', '#86AAFA', '#3A6AF0', '#133CC7'];
 const font = `font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"`;
 const mono = `font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"`;
 
 const level = (count) => (count === 0 ? 0 : Math.max(1, Math.ceil((count / maxCount) * 4)));
+const cx = (col) => (X0 + col * COL_PITCH + CELL / 2).toFixed(1);
+const cy = (row) => (Y0 + row * ROW_PITCH + CELL / 2).toFixed(1);
 
 // Group cells into week columns; each column fades in as a wave.
 const cols = [];
@@ -92,7 +96,7 @@ for (let idx = 0; idx < days.length; idx++) {
   const x = (X0 + col * COL_PITCH).toFixed(1);
   const y = (Y0 + row * ROW_PITCH).toFixed(1);
   (cols[col] ||= []).push(
-    `<rect x="${x}" y="${y}" width="${CELL_W}" height="${CELL_H}" rx="1.8" fill="${LEVELS[level(day.count)]}"/>`,
+    `<rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="2.6" fill="${LEVELS[level(day.count)]}"/>`,
   );
 }
 const cells = cols.map((rects, col) =>
@@ -109,8 +113,25 @@ for (let cur = new Date(Date.UTC(start.getUTCFullYear(), start.getUTCMonth(), 1)
   const x = X0 + col * COL_PITCH;
   if (x < prevX + 34) continue;
   prevX = x;
-  labels.push(`<text x="${x.toFixed(1)}" y="32" ${font} font-size="8.8" fill="#777777">${MONTHS[cur.getUTCMonth()]}</text>`);
+  labels.push(`<text x="${x.toFixed(1)}" y="56" ${font} font-size="10.5" fill="#777777">${MONTHS[cur.getUTCMonth()]}</text>`);
 }
+
+// Snake path: serpentine through every week column, row by row.
+const lastCol = cols.length - 1;
+let snakePath = `M ${cx(0)} ${cy(0)}`;
+for (let row = 0; row < ROWS; row++) {
+  const endCol = row % 2 === 0 ? lastCol : 0;
+  snakePath += ` L ${cx(endCol)} ${cy(row)}`;
+  if (row < ROWS - 1) snakePath += ` L ${cx(endCol)} ${cy(row + 1)}`;
+}
+
+const SNAKE_DUR = '45s';
+const snakeSegs = [0.12, 0.24, 0.36, 0.48, 0.6]
+  .map((t, n) => `<g class="snake-seg">
+      <animateMotion dur="${SNAKE_DUR}" begin="-${t}s" repeatCount="indefinite" path="${snakePath}"/>
+      <rect x="-4" y="-4" width="8" height="8" rx="2.2" fill="#1847DE" opacity="${(0.62 - n * 0.11).toFixed(2)}"/>
+    </g>`)
+  .join('\n    ');
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 ${W} ${H}"
      role="img" aria-label="GitHub contributions — last 12 months">
@@ -127,25 +148,25 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 $
       89% { stroke-opacity: 0.7; }
       96% { stroke-opacity: 0; }
     }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
   </style>
 
-  <rect x="0.5" y="0.5" width="979" height="111" rx="12"
+  <rect x="0.5" y="0.5" width="979" height="${H - 1}" rx="16"
         fill="#F7F3E9" stroke="#E5DEC9" stroke-width="1"/>
-  <rect class="panel-ring" x="0.5" y="0.5" width="979" height="111" rx="12"
+  <rect class="panel-ring" x="0.5" y="0.5" width="979" height="${H - 1}" rx="16"
         fill="none" stroke="#1847DE" stroke-width="1.5"/>
 
   <!-- Header -->
-  <rect x="14" y="10" width="3" height="12" rx="1" fill="#1847DE"/>
-  <text x="25" y="19.5" ${font} font-size="10.5" font-weight="700"
-        letter-spacing="2.1" fill="#18181F">GITHUB ACTIVITY</text>
+  <rect x="24" y="20" width="4" height="14" rx="1" fill="#1847DE"/>
+  <text x="38" y="31" ${font} font-size="13" font-weight="700"
+        letter-spacing="2.4" fill="#18181F">GITHUB ACTIVITY</text>
 
   <!-- Inline scale legend -->
-  <text x="640" y="19.5" ${font} font-size="8.2" fill="#777777">Less</text>
-  ${LEVELS.map((fill, n) => `<rect x="${665 + n * 11.5}" y="12.5" width="8" height="8" rx="1.6" fill="${fill}"/>`).join('')}
-  <text x="725" y="19.5" ${font} font-size="8.2" fill="#777777">More</text>
+  <text x="606" y="29" ${font} font-size="9.5" fill="#777777">Less</text>
+  ${LEVELS.map((fill, n) => `<rect x="${632 + n * 13}" y="20.5" width="9.5" height="9.5" rx="1.9" fill="${fill}"/>`).join('')}
+  <text x="703" y="29" ${font} font-size="9.5" fill="#777777">More</text>
 
-  <text x="964" y="19.5" text-anchor="end" ${mono} font-size="8.8" font-weight="600"
+  <text x="956" y="29" text-anchor="end" ${mono} font-size="10" font-weight="600"
         letter-spacing="0.6" fill="#55555C">${fmt(total)} CONTRIBUTIONS (LAST 12M)</text>
 
   <!-- Month labels -->
@@ -154,6 +175,16 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 $
   <!-- Contribution cells -->
   <g>
     ${cells}
+  </g>
+
+  <!-- Snake -->
+  <g>
+    <g class="snake-head">
+      <animateMotion dur="${SNAKE_DUR}" repeatCount="indefinite" path="${snakePath}"/>
+      <rect x="-7" y="-7" width="14" height="14" rx="4" fill="#1847DE" opacity="0.18"/>
+      <rect x="-4.8" y="-4.8" width="9.6" height="9.6" rx="2.6" fill="#1847DE" stroke="#F7F3E9" stroke-width="1.4"/>
+    </g>
+    ${snakeSegs}
   </g>
 </svg>
 `;
