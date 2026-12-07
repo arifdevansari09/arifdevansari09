@@ -1,93 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 326 134"
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 326 158"
      role="img" aria-label="BUILD → PatchGuard AI">
   <title>BUILD → PatchGuard AI</title>
   <defs>
-    <clipPath id="card-clip-blue">
-      <rect width="318" height="134" rx="10"/>
+    <clipPath id="card-clip-build">
+      <rect x="4" y="0" width="318" height="158" rx="12"/>
     </clipPath>
-    <linearGradient id="bg-blue" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0C3CB5"/>
-      <stop offset="100%" stop-color="#042376"/>
-    </linearGradient>
-    <radialGradient id="glow-blue" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#4C85FF" stop-opacity="0.48"/>
-      <stop offset="100%" stop-color="#4C85FF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="sheen-blue" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
   </defs>
-
   <style>
-    .card-wrap {
-      animation: cardEnter 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.00s both;
-    }
-    .icon-float {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: iconFloat 4.2s ease-in-out 0.00s infinite;
-    }
-    .node-pulse {
-      animation: nodePulse 2.4s ease-in-out infinite;
-    }
-    .card-sheen {
-      animation: sheenSweep 7s ease-in-out 0.00s infinite;
-    }
-    @keyframes cardEnter {
-      0% { transform: translateY(4px); opacity: 0.94; }
+    .card-in { animation: cardIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    @keyframes cardIn {
+      0% { transform: translateY(3px); opacity: 0.96; }
       100% { transform: translateY(0); opacity: 1; }
     }
-    @keyframes iconFloat {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-2.5px); }
-    }
-    @keyframes nodePulse {
-      0%, 100% { opacity: 0.65; }
-      50% { opacity: 1; }
-    }
-    @keyframes sheenSweep {
-      0%, 70% { transform: translateX(-340px); }
-      100% { transform: translateX(360px); }
-    }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
 
-  <g transform="translate(4, 0)" clip-path="url(#card-clip-blue)" class="card-wrap">
-    <rect width="318" height="134" fill="url(#bg-blue)"/>
+  <g clip-path="url(#card-clip-build)" class="card-in">
+    <rect x="4" width="318" height="158" fill="#1847DE"/>
+    <rect x="4.5" y="0.5" width="317" height="157" rx="11.5"
+          fill="none" stroke="#FFFFFF" stroke-opacity="0.16"/>
 
-    <!-- Icon ambient glow & orbital rings -->
-    <circle cx="258" cy="67" r="58" fill="url(#glow-blue)"/>
-    <circle cx="258" cy="67" r="34" fill="none" stroke="#FFFFFF"
-            stroke-width="0.9" stroke-opacity="0.18"/>
-    <circle cx="258" cy="67" r="46" fill="none" stroke="#FFFFFF"
-            stroke-width="0.8" stroke-opacity="0.18"/>
-    <ellipse cx="258" cy="67" rx="48" ry="18" transform="rotate(-18 258 67)"
-             fill="none" stroke="#FFFFFF" stroke-width="0.9" stroke-opacity="0.18"/>
+    <text x="22" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="11" font-weight="700" letter-spacing="2.2" fill="#DCE6FF">BUILD →</text>
+    <text x="306" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="11" fill="#FFFFFF" fill-opacity="0.5">01</text>
 
-    <!-- Illustration -->
-    <g transform="translate(0, 15)">
-    
-    <g class="icon-float">
-      <path d="M 258 24 L 281 33 L 281 52 C 281 67 270 77 258 82 C 246 77 235 67 235 52 L 235 33 Z"
-            fill="#1D5DF2" fill-opacity="0.72" stroke="#93C5FD" stroke-width="1.6"/>
-      <path d="M 258 29 L 276 36.5 L 276 52 C 276 64 267 72.5 258 76.5 C 249 72.5 240 64 240 52 L 240 36.5 Z"
-            fill="#0A2E8C" fill-opacity="0.45" stroke="#BFDBFE" stroke-width="0.9" stroke-opacity="0.7"/>
-      <text x="258" y="57" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
-            font-size="14" font-weight="700" fill="#FFFFFF">&lt;/&gt;</text>
+    <text x="22" y="76" font-family="Georgia, 'Times New Roman', Times, serif"
+          font-size="30" font-weight="700" fill="#FFFFFF">PatchGuard</text>
+    <text x="22" y="105" font-family="Georgia, 'Times New Roman', Times, serif"
+          font-size="25" font-style="italic" fill="#FFFFFF">AI</text>
+
+    <line x1="22" y1="120" x2="58" y2="120" stroke="#FFFFFF" stroke-opacity="0.35"/>
+
+    <text x="22" y="141" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="12" font-weight="500" fill="#D5E0FA">Requirement-aware software verification</text>
+
+    <g transform="translate(250, 48)" fill="none" stroke="#FFFFFF" stroke-opacity="0.92"
+       stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 5 L39 11 L39 23 C39 33 32.5 39.5 24 43 C15.5 39.5 9 33 9 23 L9 11 Z"/>
+      <path d="M17.5 23.5 L22 28 L30.5 18.5"/>
     </g>
-    </g>
-
-    <!-- Text content -->
-    <text x="18" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5"
-          font-weight="700" letter-spacing="1.6" fill="#DCE7FF">BUILD →</text>
-    <text x="18" y="66" font-family="Georgia, 'Times New Roman', Times, serif" font-size="26" font-weight="700" fill="#FFFFFF">PatchGuard <tspan font-style="italic">AI</tspan></text>
-    <text x="18" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DCE7FF">Requirement-aware software</text>
-    <text x="18" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DCE7FF">verification</text>
-
-    <!-- Subtle periodic sheen -->
-    <rect x="-80" y="0" width="90" height="134" transform="skewX(-18)"
-          fill="url(#sheen-blue)" class="card-sheen"/>
   </g>
 </svg>

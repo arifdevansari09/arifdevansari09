@@ -1,0 +1,34 @@
+{
+  "owner": "arifdevansari09",
+  "exclude": [],
+  "projects": [
+    {
+      "repo": "arifnote",
+      "title": "SmartNote AI",
+      "tag": "ACTIVE",
+      "desc": ["AI-powered note-taking app with", "smart search and summarization"],
+      "icon": "monitor"
+    },
+    {
+      "repo": "JAVA_DSA_PROJECT_SEM_3_2026",
+      "title": "Inventory Management",
+      "tag": "JAVA SPRING BOOT",
+      "desc": ["Backend inventory system built with", "Spring Boot, REST APIs & SQL"],
+      "icon": "shield"
+    },
+    {
+      "repo": "cosmic-compass",
+      "title": "Cosmic Watch",
+      "tag": "TYPESCRIPT",
+      "desc": ["Web-based cosmic time tracker", "with beautiful animated UI"],
+      "icon": "chart"
+    },
+    {
+      "repo": "emerald-design-studio",
+      "title": "Emerald Design Studio",
+      "tag": "TYPESCRIPT",
+      "desc": ["Design studio web experience built", "with modern TypeScript tooling"],
+      "icon": "gem"
+    }
+  ]
+}

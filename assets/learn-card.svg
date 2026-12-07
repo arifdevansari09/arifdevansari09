@@ -1,101 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 326 134"
-     role="img" aria-label="LEARN → Learning in Public ">
-  <title>LEARN → Learning in Public </title>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 326 158"
+     role="img" aria-label="LEARN → Learning in Public">
+  <title>LEARN → Learning in Public</title>
   <defs>
-    <clipPath id="card-clip-yellow">
-      <rect width="318" height="134" rx="10"/>
+    <clipPath id="card-clip-learn">
+      <rect x="4" y="0" width="318" height="158" rx="12"/>
     </clipPath>
-    <linearGradient id="bg-yellow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFC224"/>
-      <stop offset="100%" stop-color="#C68A04"/>
-    </linearGradient>
-    <radialGradient id="glow-yellow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFE98A" stop-opacity="0.48"/>
-      <stop offset="100%" stop-color="#FFE98A" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="sheen-yellow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFBEB" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#FFFBEB" stop-opacity="0"/>
-    </linearGradient>
   </defs>
-
   <style>
-    .card-wrap {
-      animation: cardEnter 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.28s both;
-    }
-    .icon-float {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: iconFloat 4.2s ease-in-out 0.28s infinite;
-    }
-    .node-pulse {
-      animation: nodePulse 2.4s ease-in-out infinite;
-    }
-    .card-sheen {
-      animation: sheenSweep 7s ease-in-out 0.28s infinite;
-    }
-    @keyframes cardEnter {
-      0% { transform: translateY(4px); opacity: 0.94; }
+    .card-in { animation: cardIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    @keyframes cardIn {
+      0% { transform: translateY(3px); opacity: 0.96; }
       100% { transform: translateY(0); opacity: 1; }
     }
-    @keyframes iconFloat {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-2.5px); }
-    }
-    @keyframes nodePulse {
-      0%, 100% { opacity: 0.65; }
-      50% { opacity: 1; }
-    }
-    @keyframes sheenSweep {
-      0%, 70% { transform: translateX(-340px); }
-      100% { transform: translateX(360px); }
-    }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
 
-  <g transform="translate(4, 0)" clip-path="url(#card-clip-yellow)" class="card-wrap">
-    <rect width="318" height="134" fill="url(#bg-yellow)"/>
+  <g clip-path="url(#card-clip-learn)" class="card-in">
+    <rect x="4" width="318" height="158" fill="#E5AC1F"/>
+    <rect x="4.5" y="0.5" width="317" height="157" rx="11.5"
+          fill="none" stroke="#18181F" stroke-opacity="0.14"/>
 
-    <!-- Icon ambient glow & orbital rings -->
-    <circle cx="258" cy="67" r="58" fill="url(#glow-yellow)"/>
-    <circle cx="258" cy="67" r="34" fill="none" stroke="#785000"
-            stroke-width="0.9" stroke-opacity="0.18"/>
-    <circle cx="258" cy="67" r="46" fill="none" stroke="#785000"
-            stroke-width="0.8" stroke-opacity="0.18"/>
-    <ellipse cx="258" cy="67" rx="48" ry="18" transform="rotate(-18 258 67)"
-             fill="none" stroke="#785000" stroke-width="0.9" stroke-opacity="0.18"/>
+    <text x="22" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="11" font-weight="700" letter-spacing="2.2" fill="#18181F" fill-opacity="0.78">LEARN →</text>
+    <text x="306" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="11" fill="#18181F" fill-opacity="0.45">03</text>
 
-    <!-- Illustration -->
-    <g transform="translate(0, 15)">
-    
-    <g class="icon-float" transform="translate(6, 0)">
-      <!-- Back cover -->
-      <path d="M 234 38 L 258 43 L 282 38 L 282 72 L 258 77 L 234 72 Z"
-            fill="#9A6702" fill-opacity="0.48" stroke="#FFF3C4" stroke-width="1.1"/>
-      <!-- Left page -->
-      <path d="M 237 35 C 245 33 253 35 258 40 L 258 73 C 252 69 245 68 237 70 Z"
-            fill="#FFF7D6" stroke="#FDE68A" stroke-width="1.1"/>
-      <!-- Right page -->
-      <path d="M 279 35 C 271 33 263 35 258 40 L 258 73 C 264 69 271 68 279 70 Z"
-            fill="#FDE68A" stroke="#FFFBEB" stroke-width="1.1"/>
-      <!-- Spine crease & subtle page lines -->
-      <line x1="258" y1="40" x2="258" y2="73" stroke="#B45309" stroke-width="1.1" stroke-opacity="0.5"/>
-      <path d="M 241 44 Q 248 43 254 46 M 241 52 Q 248 51 254 54 M 241 60 Q 248 59 254 62"
-            fill="none" stroke="#B45309" stroke-width="1" stroke-opacity="0.35"/>
-      <path d="M 262 46 Q 268 43 275 44 M 262 54 Q 268 51 275 52 M 262 62 Q 268 59 275 60"
-            fill="none" stroke="#92400E" stroke-width="1" stroke-opacity="0.35"/>
+    <text x="22" y="76" font-family="Georgia, 'Times New Roman', Times, serif"
+          font-size="30" font-weight="700" fill="#18181F">Learning</text>
+    <text x="22" y="105" font-family="Georgia, 'Times New Roman', Times, serif"
+          font-size="25" font-style="italic" fill="#18181F">in Public</text>
+
+    <line x1="22" y1="120" x2="58" y2="120" stroke="#18181F" stroke-opacity="0.32"/>
+
+    <text x="22" y="141" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="12" font-weight="500" fill="#18181F" fill-opacity="0.75">Python • Backend • AI/ML</text>
+
+    <g transform="translate(250, 48)" fill="none" stroke="#18181F" stroke-opacity="0.85"
+       stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 10 C13 7.5 19.5 8 24 11 C28.5 8 35 7.5 41 10 L41 37
+               C35 34.5 28.5 35 24 38 C19.5 35 13 34.5 7 37 Z"/>
+      <path d="M24 11 V38"/>
+      <path d="M12 17 C15.5 15.8 18.5 16 21 17.4 M12 23 C15.5 21.8 18.5 22 21 23.4
+               M27 17.4 C29.5 16 32.5 15.8 36 17 M27 23.4 C29.5 22 32.5 21.8 36 23"/>
     </g>
-    </g>
-
-    <!-- Text content -->
-    <text x="18" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5"
-          font-weight="700" letter-spacing="1.6" fill="#2B1F02">LEARN →</text>
-    <text x="18" y="65" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-weight="700" font-style="italic" letter-spacing="-0.4" fill="#111111">Learning in Public</text>
-    <text x="18" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#241A02">Python • Backend • AI/ML</text>
-
-    <!-- Subtle periodic sheen -->
-    <rect x="-80" y="0" width="90" height="134" transform="skewX(-18)"
-          fill="url(#sheen-yellow)" class="card-sheen"/>
   </g>
 </svg>

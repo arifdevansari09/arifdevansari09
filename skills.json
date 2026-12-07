@@ -1,0 +1,12 @@
+{
+  "tiles": [
+    { "label": "Python", "icon": "python" },
+    { "label": "FastAPI", "icon": "fastapi" },
+    { "label": "SQL", "icon": "sql" },
+    { "label": "Docker", "icon": "docker" },
+    { "label": "Linux", "icon": "linux" },
+    { "label": "Git", "icon": "git" },
+    { "label": "AWS", "icon": "aws" },
+    { "label": "REST APIs", "icon": "rest-apis" }
+  ]
+}
