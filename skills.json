@@ -1,6 +1,8 @@
 {
   "tiles": [
     { "label": "Python", "icon": "python" },
+    { "label": "Java", "icon": "java" },
+    { "label": "JavaScript", "icon": "javascript" },
     { "label": "FastAPI", "icon": "fastapi" },
     { "label": "SQL", "icon": "sql" },
     { "label": "Docker", "icon": "docker" },

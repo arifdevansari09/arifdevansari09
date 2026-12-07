@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/skills.svg" width="100%" alt="Skills — Python, FastAPI, SQL, Docker, Linux, Git, AWS, REST APIs">
+  <img src="assets/skills.svg" width="100%" alt="Skills — Python, Java, JavaScript, FastAPI, SQL, Docker, Linux, Git, AWS, REST APIs">
 </p>
 
 <p align="center">

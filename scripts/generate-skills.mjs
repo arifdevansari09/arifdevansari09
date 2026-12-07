@@ -13,8 +13,8 @@ const MONO = `font-family="ui-monospace, SFMono-Regular, Menlo, monospace"`;
 const xmlEsc = (s) => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 
 // ---------- skills.svg : big logo tiles ----------
-const COLS = 4;
-const TW = 230, TH = 84, MX = 14;
+const COLS = 5;
+const TW = 176, TH = 66, MX = 14;
 const GX = (980 - MX * 2 - COLS * TW) / (COLS - 1);
 const rows = Math.ceil(data.tiles.length / COLS);
 const W = 980;
@@ -32,14 +32,14 @@ const tiles = data.tiles.map((tile, i) => {
   const x = +(MX + (i % COLS) * (TW + GX)).toFixed(2);
   const y = Math.floor(i / COLS) * (TH + 12);
   return `  <g transform="translate(${x}, ${y})">
-    <rect x="0.5" y="0.5" width="${TW - 1}" height="${TH - 1}" rx="24"
+    <rect x="0.5" y="0.5" width="${TW - 1}" height="${TH - 1}" rx="20"
           fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
-    <g transform="translate(1.4, -2) scale(2.2)">
+    <g transform="translate(-6.3, -5) scale(1.9)">
       <g transform="translate(2, 3)">
       ${iconFor(tile.icon)}
       </g>
     </g>
-    <text x="78" y="48" ${SANS} font-size="17" font-weight="600" fill="#18181F">${xmlEsc(tile.label)}</text>
+    <text x="56" y="38" ${SANS} font-size="15" font-weight="600" fill="#18181F">${xmlEsc(tile.label)}</text>
   </g>`;
 }).join('\n');
 
