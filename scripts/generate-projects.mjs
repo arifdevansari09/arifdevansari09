@@ -21,7 +21,7 @@ const xmlEsc = (s) => String(s)
   .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
   .replaceAll('"', '&quot;').replaceAll("'", '&apos;');
 
-function wrap(text, width = 38, maxLines = 2) {
+function wrap(text, width = 50, maxLines = 2) {
   const words = String(text).replace(/\s+/g, ' ').trim().split(' ');
   const lines = [];
   let line = '';
@@ -37,128 +37,110 @@ function wrap(text, width = 38, maxLines = 2) {
   return lines;
 }
 
+// 30x30 monoline glyphs, drawn in brand blue on a soft cream chip.
 const ICONS = {
   monitor: `
-    <rect x="26.5" y="33" width="21" height="14" rx="2" fill="#232B42"
-          stroke="#9BB5FF" stroke-width="1.3"/>
-    <path d="M 24 49.5 L 50 49.5" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round"/>
-    <rect x="30" y="36.5" width="14" height="7" rx="1" fill="#3B6CF0" fill-opacity="0.45"/>`,
+    <rect x="3.5" y="5" width="23" height="15.5" rx="2.5"/>
+    <path d="M11 26 H19 M15 20.5 V26"/>
+    <path d="M7.5 10.5 H14" stroke-opacity="0.55"/>`,
   shield: `
-    <path d="M 37 29 L 47 33 L 47 41.5 C 47 48 42.5 52.5 37 54.5 C 31.5 52.5 27 48 27 41.5 L 27 33 Z"
-          fill="#1D5DF2" fill-opacity="0.72" stroke="#7EB0FF" stroke-width="1.3"/>
-    <text x="37" y="44.5" text-anchor="middle" font-family="ui-monospace, monospace"
-          font-size="8.2" font-weight="700" fill="#FFFFFF">&lt;/&gt;</text>`,
+    <path d="M15 3.5 L25.5 8 V14.5 C25.5 20.8 21.2 24.8 15 27 C8.8 24.8 4.5 20.8 4.5 14.5 V8 Z"/>
+    <path d="M11.5 11.5 L8.8 14.5 L11.5 17.5 M18.5 11.5 L21.2 14.5 L18.5 17.5"/>`,
   chart: `
-    <rect x="26" y="45" width="4" height="8" rx="1" fill="#4B7CF9"/>
-    <rect x="32.5" y="41" width="4" height="12" rx="1" fill="#6F9BFF"/>
-    <rect x="39" y="36" width="4" height="17" rx="1" fill="#9EC0FF"/>
-    <path d="M 26 42 L 33 36 L 38 38 L 46 30" fill="none" stroke="#FFFFFF"
-          stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 42.5 30 L 46 30 L 46 33.5" fill="none" stroke="#FFFFFF"
-          stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>`,
+    <path d="M6 24.5 V18.5 M12 24.5 V12.5 M18 24.5 V16 M24 24.5 V7.5" stroke-width="2.2"/>
+    <path d="M6.5 14 L13.5 8.5 L18.5 11 L25 4.5"/>
+    <path d="M20.5 4.5 H25 V9"/>`,
   gem: `
-    <path d="M 37 27 L 47 34 L 44 49 L 37 55 L 30 49 L 27 34 Z"
-          fill="#0FA968" fill-opacity="0.85" stroke="#6EE7B7" stroke-width="1.2"/>
-    <path d="M 37 27 L 37 55 M 27 34 L 47 34 M 30 49 L 44 49" stroke="#053B26"
-          stroke-width="0.9" stroke-opacity="0.55"/>`,
+    <path d="M10.5 4 H19.5 L26 11 L15 26.5 L4 11 Z"/>
+    <path d="M4 11 H26 M10.5 4 L12.7 11 L15 26.5 M19.5 4 L17.3 11 L15 26.5" stroke-opacity="0.6"/>`,
   code: `
-    <path d="M 30 36 L 23 46 L 30 56" fill="none" stroke="#9EC0FF" stroke-width="1.8"
-          stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 44 36 L 51 46 L 44 56" fill="none" stroke="#9EC0FF" stroke-width="1.8"
-          stroke-linecap="round" stroke-linejoin="round"/>
-    <line x1="41" y1="33" x2="35" y2="59" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>`,
+    <path d="M11 8.5 L4.5 15 L11 21.5 M19 8.5 L25.5 15 L19 21.5 M17 6.5 L13 23.5"/>`,
 };
 
 const TAG_STYLE = {
-  ACTIVE: ['#DCE4FA', '#1847DE'],
-  'JAVA SPRING BOOT': ['#FCE4E4', '#B91C1C'],
-  TYPESCRIPT: ['#FEF0C7', '#A16207'],
-  JAVA: ['#FCE4E4', '#B91C1C'],
-  PYTHON: ['#DBEAFE', '#1D4ED8'],
-  JAVASCRIPT: ['#FEF9C3', '#854D0E'],
-  HTML: ['#FFE4E6', '#BE123C'],
-  CSS: ['#F3E8FF', '#7E22CE'],
+  ACTIVE: ['#E7EEFF', '#1847DE'],
+  'JAVA SPRING BOOT': ['#F6E2DD', '#A43A26'],
+  TYPESCRIPT: ['#F4EBCC', '#7A5B10'],
+  JAVA: ['#F6E2DD', '#A43A26'],
+  PYTHON: ['#E1EAFB', '#1F4FD8'],
+  JAVASCRIPT: ['#F7EFC9', '#6B5510'],
+  HTML: ['#F8E4E0', '#A33B2E'],
+  CSS: ['#EFE7F7', '#6A3C93'],
 };
 
+const titleMeasure = (s, fs) => [...s].reduce((w, ch) => {
+  if (ch === ' ') return w + fs * 0.28;
+  if (/[A-Z0-9]/.test(ch)) return w + fs * 0.78;
+  if ('mw'.includes(ch)) return w + fs * 0.75;
+  return w + fs * 0.62;
+}, 0);
+
 function fitHeader(title, tag) {
-  const RIGHT = 314;
-  let titleFont = 14.6;
-  let titleW = title.length * 7.8;
-  let tagFont = 8.8;
-  let pillW = Math.round(tag.length * 5.5 + 16);
-  if (tag.length > 12) { tagFont = 8.0; pillW = Math.round(tag.length * 4.7 + 12); }
-  let pillX = Math.round(76 + titleW + 6);
-  if (pillX + pillW > RIGHT) {
-    titleFont = 13.4;
-    titleW = title.length * 7.15;
-    pillX = Math.round(76 + titleW + 6);
-  }
-  if (pillX + pillW > RIGHT) pillX = RIGHT - pillW;
-  if (pillX < 76 + titleW + 3) {
-    titleFont = 12.8;
-    titleW = title.length * 6.9;
-    pillX = Math.round(76 + titleW + 6);
-    if (pillX + pillW > RIGHT) pillX = RIGHT - pillW;
-  }
+  const titleX = 90;
+  const rightEdge = 452;
+  const tagFont = 9.5;
+  const pillW = Math.ceil(tag.length * 6.4) + 18;
+  const pillX = rightEdge - pillW;
+  let titleFont = 22;
+  while (titleFont > 16 && titleX + titleMeasure(title, titleFont) > pillX - 12) titleFont -= 0.5;
   return { titleFont, tagFont, pillW, pillX };
 }
 
-function cardSvg({ title, tag, lines, icon, index }) {
-  const [pillBg, pillFg] = TAG_STYLE[tag] || ['#EEEDE8', '#55555C'];
+function cardSvg({ title, tag, lines, icon, index, repo }) {
+  const [pillBg, pillFg] = TAG_STYLE[tag] || ['#EFEBDD', '#6F6858'];
   const { titleFont, tagFont, pillW, pillX } = fitHeader(title, tag);
   const pillCx = (pillX + pillW / 2).toFixed(1);
-  const delay = (index * 0.12).toFixed(2);
+  const delay = (index * 0.1).toFixed(2);
   const l1 = lines[0] || '';
   const l2 = lines[1] || '';
-  const font = `font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"`;
+  const SANS = `font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"`;
+  const SERIF = `font-family="Georgia, 'Times New Roman', Times, serif"`;
+  const MONO = `font-family="ui-monospace, SFMono-Regular, Menlo, monospace"`;
   const label = `${title} (${tag})`;
+  const meta = `${String(index + 1).padStart(2, '0')} — ${repo.toUpperCase()}`;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 326 108"
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 480 168"
      role="img" aria-label="${xmlEsc(label)}">
   <title>${xmlEsc(title)} — ${xmlEsc(tag)}</title>
   <style>
-    .proj-card {
-      animation: projIn 0.55s ease-out ${delay}s both;
-    }
-    .proj-arrow {
-      animation: arrowNudge 3.2s ease-in-out ${delay}s infinite;
-    }
+    .proj-card { animation: projIn 0.55s ease-out ${delay}s both; }
     @keyframes projIn {
-      0% { transform: translateY(3px); opacity: 0.94; }
+      0% { transform: translateY(3px); opacity: 0.95; }
       100% { transform: translateY(0); opacity: 1; }
     }
-    @keyframes arrowNudge {
-      0%, 100% { transform: translateX(0); }
-      50% { transform: translateX(2.5px); }
-    }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
 
-  <g transform="translate(4, 0)" class="proj-card">
-    <rect x="0.5" y="0.5" width="317" height="107" rx="10"
-          fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+  <g class="proj-card">
+    <rect x="4.5" y="0.5" width="471" height="167" rx="16"
+          fill="#FBF7EC" stroke="#E5DEC9" stroke-width="1"/>
 
-    <!-- Dark emblem box -->
-    <rect x="14" y="22" width="54" height="54" rx="11" fill="#131826"/>
-    <g transform="translate(4, 3)">${ICONS[icon] || ICONS.code}
+    <!-- Emblem chip -->
+    <rect class="emblem" x="28" y="28" width="46" height="46" rx="12"
+          fill="#F1EBDC" stroke="#E3DBC9"/>
+    <g transform="translate(36, 36)" fill="none" stroke="#1847DE"
+       stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      ${(ICONS[icon] || ICONS.code).trim()}
     </g>
 
-    <!-- Title and status pill -->
-    <text x="76" y="40" ${font} font-size="${titleFont}"
+    <!-- Title and status tag -->
+    <text class="title" x="90" y="54" ${SERIF} font-size="${titleFont}"
           font-weight="700" fill="#18181F">${xmlEsc(title)}</text>
-    <rect x="${pillX}" y="26" width="${pillW}" height="17" rx="8.5" fill="${pillBg}"/>
-    <text x="${pillCx}" y="38.2" text-anchor="middle"
-          ${font} font-size="${tagFont}" font-weight="700"
-          letter-spacing="0.5" fill="${pillFg}">${xmlEsc(tag)}</text>
+    <rect class="tag" x="${pillX}" y="30" width="${pillW}" height="21" rx="10.5" fill="${pillBg}"/>
+    <text class="tagtext" x="${pillCx}" y="44.5" text-anchor="middle"
+          ${MONO} font-size="${tagFont}" font-weight="700"
+          letter-spacing="0.6" fill="${pillFg}">${xmlEsc(tag)}</text>
 
     <!-- Description -->
-    <text x="76" y="58" ${font} font-size="11.8" fill="#55555C">${xmlEsc(l1)}</text>
-    <text x="76" y="73" ${font} font-size="11.8" fill="#55555C">${xmlEsc(l2)}</text>
+    <text x="90" y="86" ${SANS} font-size="13" font-weight="500" fill="#6B6455">${xmlEsc(l1)}</text>
+    <text x="90" y="105" ${SANS} font-size="13" font-weight="500" fill="#6B6455">${xmlEsc(l2)}</text>
 
-    <!-- Subtle trailing arrow -->
-    <path d="M 297 52 L 304 52 M 301 49 L 304.5 52 L 301 55"
-          fill="none" stroke="#55555C" stroke-width="1.4"
-          stroke-linecap="round" stroke-linejoin="round" class="proj-arrow"/>
+    <!-- Footer meta + arrow -->
+    <line x1="28" y1="124" x2="452" y2="124" stroke="#E5DEC9" stroke-width="1"/>
+    <text x="28" y="145" ${MONO} font-size="9.5" letter-spacing="0.5" fill="#A09A88">${xmlEsc(meta)}</text>
+    <path d="M 435 147 L 449 133 M 437.5 133 H 449 V 144.5"
+          fill="none" stroke="#1847DE" stroke-width="1.7"
+          stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>
 `;
@@ -198,7 +180,7 @@ async function main() {
     const icon = o.icon || 'code';
 
     const file = path.join(outDir, `${name}.svg`);
-    fs.writeFileSync(file, cardSvg({ title, tag, lines, icon, index: i }));
+    fs.writeFileSync(file, cardSvg({ title, tag, lines, icon, index: i, repo: name }));
     return { name, title, tag, file: `assets/projects/${name}.svg` };
   });
 
