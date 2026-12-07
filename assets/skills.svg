@@ -1,8 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 980 144"
      role="img" aria-label="Skills — Python, Java, JavaScript, FastAPI, SQL, Docker, Linux, Git, AWS, REST APIs">
   <title>Skills — Python, Java, JavaScript, FastAPI, SQL, Docker, Linux, Git, AWS, REST APIs</title>
+  <style>
+    .tile-in { animation: tileIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    @keyframes tileIn {
+      0% { opacity: 0; transform: translateY(5px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
 
   <g transform="translate(14, 0)">
+    <g class="tile-in" style="animation-delay: 0.00s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
           fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
@@ -14,8 +23,10 @@
       </g>
     </g>
     <text x="56" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#18181F">Python</text>
+    </g>
   </g>
   <g transform="translate(208, 0)">
+    <g class="tile-in" style="animation-delay: 0.06s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
           fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
@@ -28,8 +39,10 @@
       </g>
     </g>
     <text x="56" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#18181F">Java</text>
+    </g>
   </g>
   <g transform="translate(402, 0)">
+    <g class="tile-in" style="animation-delay: 0.12s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
           fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
@@ -40,8 +53,10 @@
       </g>
     </g>
     <text x="56" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#18181F">JavaScript</text>
+    </g>
   </g>
   <g transform="translate(596, 0)">
+    <g class="tile-in" style="animation-delay: 0.18s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
           fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
@@ -51,8 +66,10 @@
       </g>
     </g>
     <text x="56" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#18181F">FastAPI</text>
+    </g>
   </g>
   <g transform="translate(790, 0)">
+    <g class="tile-in" style="animation-delay: 0.24s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
           fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
@@ -65,8 +82,10 @@
       </g>
     </g>
     <text x="56" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#18181F">SQL</text>
+    </g>
   </g>
   <g transform="translate(14, 78)">
+    <g class="tile-in" style="animation-delay: 0.30s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
           fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
@@ -81,8 +100,10 @@
       </g>
     </g>
     <text x="56" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#18181F">Docker</text>
+    </g>
   </g>
   <g transform="translate(208, 78)">
+    <g class="tile-in" style="animation-delay: 0.36s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
           fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
@@ -98,8 +119,10 @@
       </g>
     </g>
     <text x="56" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#18181F">Linux</text>
+    </g>
   </g>
   <g transform="translate(402, 78)">
+    <g class="tile-in" style="animation-delay: 0.42s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
           fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
@@ -112,8 +135,10 @@
       </g>
     </g>
     <text x="56" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#18181F">Git</text>
+    </g>
   </g>
   <g transform="translate(596, 78)">
+    <g class="tile-in" style="animation-delay: 0.48s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
           fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
@@ -127,8 +152,10 @@
       </g>
     </g>
     <text x="56" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#18181F">AWS</text>
+    </g>
   </g>
   <g transform="translate(790, 78)">
+    <g class="tile-in" style="animation-delay: 0.54s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
           fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
@@ -143,5 +170,6 @@
       </g>
     </g>
     <text x="56" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#18181F">REST APIs</text>
+    </g>
   </g>
 </svg>

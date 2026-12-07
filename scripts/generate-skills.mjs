@@ -31,7 +31,9 @@ function iconFor(name) {
 const tiles = data.tiles.map((tile, i) => {
   const x = +(MX + (i % COLS) * (TW + GX)).toFixed(2);
   const y = Math.floor(i / COLS) * (TH + 12);
+  const delay = (i * 0.06).toFixed(2);
   return `  <g transform="translate(${x}, ${y})">
+    <g class="tile-in" style="animation-delay: ${delay}s">
     <rect x="0.5" y="0.5" width="${TW - 1}" height="${TH - 1}" rx="20"
           fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
@@ -40,6 +42,7 @@ const tiles = data.tiles.map((tile, i) => {
       </g>
     </g>
     <text x="56" y="38" ${SANS} font-size="15" font-weight="600" fill="#18181F">${xmlEsc(tile.label)}</text>
+    </g>
   </g>`;
 }).join('\n');
 
@@ -47,6 +50,14 @@ const labels = data.tiles.map((t) => t.label).join(', ');
 fs.writeFileSync(path.join(ROOT, 'assets', 'skills.svg'), `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 ${W} ${H}"
      role="img" aria-label="Skills — ${xmlEsc(labels)}">
   <title>Skills — ${xmlEsc(labels)}</title>
+  <style>
+    .tile-in { animation: tileIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    @keyframes tileIn {
+      0% { opacity: 0; transform: translateY(5px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
 
 ${tiles}
 </svg>
