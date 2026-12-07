@@ -107,7 +107,7 @@ def _render_card(card: dict[str, Any], index: int) -> str:
     theme_name = card["theme"]
     t = CARD_THEMES[theme_name]
     gutter = 4
-    card_w, height = 318, 104
+    card_w, height = 318, 134
     total_w = card_w + gutter * 2
 
     label = esc(card["label"])
@@ -117,25 +117,25 @@ def _render_card(card: dict[str, Any], index: int) -> str:
 
     if theme_name == "blue":
         title_svg = (
-            f'<text x="18" y="54" font-family="{FONTS["serif"]}" font-size="22" '
+            f'<text x="18" y="66" font-family="{FONTS["serif"]}" font-size="26" '
             f'font-weight="700" fill="{t["title_color"]}">{title_main} '
             f'<tspan font-style="italic">{title_accent}</tspan></text>'
         )
         icon_svg = _shield_icon()
     elif theme_name == "red":
         title_svg = (
-            f'<text x="18" y="54" font-family="{FONTS["serif"]}" font-size="22" '
+            f'<text x="18" y="66" font-family="{FONTS["serif"]}" font-size="26" '
             f'font-weight="700" font-style="italic" fill="{t["title_color"]}">{title_main}</text>'
         )
         icon_svg = _brain_icon()
     else:
         title_svg = (
-            f'<text x="18" y="53" font-family="{FONTS["serif"]}" font-size="20.5" '
+            f'<text x="18" y="65" font-family="{FONTS["serif"]}" font-size="24" '
             f'font-weight="700" font-style="italic" letter-spacing="-0.4" fill="{t["title_color"]}">{title_main}</text>'
         )
         icon_svg = _book_icon()
 
-    desc_start_y = 73 if len(desc_lines) > 1 else 77
+    desc_start_y = 88 if len(desc_lines) > 1 else 92
     desc_svg = "\n    ".join(
         f'<text x="18" y="{desc_start_y + i * 15}" font-family="{FONTS["sans"]}" '
         f'font-size="11.5" font-weight="500" fill="{t["desc_color"]}">{line}</text>'
@@ -204,19 +204,21 @@ def _render_card(card: dict[str, Any], index: int) -> str:
     <rect width="{card_w}" height="{height}" fill="url(#bg-{theme_name})"/>
 
     <!-- Icon ambient glow & orbital rings -->
-    <circle cx="258" cy="52" r="58" fill="url(#glow-{theme_name})"/>
-    <circle cx="258" cy="52" r="34" fill="none" stroke="{t['orbit_color']}"
+    <circle cx="258" cy="67" r="58" fill="url(#glow-{theme_name})"/>
+    <circle cx="258" cy="67" r="34" fill="none" stroke="{t['orbit_color']}"
             stroke-width="0.9" stroke-opacity="{t['orbit_opacity']}"/>
-    <circle cx="258" cy="52" r="46" fill="none" stroke="{t['orbit_color']}"
+    <circle cx="258" cy="67" r="46" fill="none" stroke="{t['orbit_color']}"
             stroke-width="0.8" stroke-opacity="{t['orbit_opacity']}"/>
-    <ellipse cx="258" cy="52" rx="48" ry="18" transform="rotate(-18 258 52)"
+    <ellipse cx="258" cy="67" rx="48" ry="18" transform="rotate(-18 258 67)"
              fill="none" stroke="{t['orbit_color']}" stroke-width="0.9" stroke-opacity="{t['orbit_opacity']}"/>
 
     <!-- Illustration -->
+    <g transform="translate(0, 15)">
     {icon_svg}
+    </g>
 
     <!-- Text content -->
-    <text x="18" y="25" font-family="{FONTS['sans']}" font-size="10"
+    <text x="18" y="29" font-family="{FONTS['sans']}" font-size="11.5"
           font-weight="700" letter-spacing="1.6" fill="{t['label_color']}">{label}</text>
     {title_svg}
     {desc_svg}

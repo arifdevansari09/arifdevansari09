@@ -58,12 +58,12 @@ def _approx_text_width(text: str, font_size: float, bold: bool = False) -> float
 
 def generate_section_header(output_path: Path = ASSETS_DIR / "section-projects.svg") -> Path:
     """Generate the FEATURED PROJECTS section header strip."""
-    width, height = CANVAS_WIDTH, 22
+    width, height = CANVAS_WIDTH, 28
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 {width} {height}"
      role="img" aria-label="Featured Projects">
-  <rect x="4" y="0" width="186" height="{height}" rx="6" fill="{PALETTE['cream']}"/>
-  <rect x="12" y="4" width="3" height="13" rx="1" fill="{PALETTE['blue_primary']}"/>
-  <text x="23" y="14.5" font-family="{FONTS['sans']}" font-size="11.5" font-weight="700"
+  <rect x="4" y="0" width="196" height="{height}" rx="7" fill="{PALETTE['cream']}"/>
+  <rect x="12" y="6" width="3" height="16" rx="1" fill="{PALETTE['blue_primary']}"/>
+  <text x="23" y="18" font-family="{FONTS['sans']}" font-size="13" font-weight="700"
         letter-spacing="2.2" fill="{PALETTE['ink']}">FEATURED PROJECTS</text>
 </svg>"""
     return write_svg(output_path, svg)
@@ -72,20 +72,20 @@ def generate_section_header(output_path: Path = ASSETS_DIR / "section-projects.s
 def _render_project_card(project: dict[str, Any], index: int) -> str:
     """Render one compact project card SVG."""
     gutter = 4
-    card_w, height = 318, 84
+    card_w, height = 318, 108
     total_w = card_w + gutter * 2
     name = esc(project["name"])
     status = esc(project["status"])
     badge_bg, badge_fg = STATUS_THEMES.get(project.get("status_theme", "blue"), STATUS_THEMES["blue"])
     desc_lines = [esc(line) for line in project["description_lines"]]
 
-    title_size = 11.2 if len(project["name"]) > 20 else 12.6
+    title_size = 13.2 if len(project["name"]) > 20 else 14.6
     title_w = _approx_text_width(project["name"], title_size, bold=True)
     badge_x = min(72 + title_w + 10, 236)
     badge_w = max(44, len(project["status"]) * 5.6 + 14)
 
     desc_svg = "\n  ".join(
-        f'<text x="72" y="{49 + i * 14}" font-family="{FONTS["sans"]}" font-size="10.5" '
+        f'<text x="76" y="{58 + i * 15}" font-family="{FONTS["sans"]}" font-size="11.8" '
         f'fill="{PALETTE["ink_muted"]}">{line}</text>'
         for i, line in enumerate(desc_lines[:2])
     )
@@ -117,23 +117,25 @@ def _render_project_card(project: dict[str, Any], index: int) -> str:
           fill="{PALETTE['cream_card']}" stroke="{PALETTE['border']}" stroke-width="1"/>
 
     <!-- Dark emblem box -->
-    <rect x="14" y="19" width="46" height="46" rx="9" fill="{PALETTE['icon_box_bg']}"/>
+    <rect x="14" y="22" width="54" height="54" rx="11" fill="{PALETTE['icon_box_bg']}"/>
+    <g transform="translate(4, 3)">
     {_project_icon(project.get("icon", "shield"))}
+    </g>
 
     <!-- Title and status pill -->
-    <text x="72" y="32" font-family="{FONTS['sans']}" font-size="{title_size}"
+    <text x="76" y="40" font-family="{FONTS['sans']}" font-size="{title_size}"
           font-weight="700" fill="{PALETTE['ink']}">{name}</text>
-    <rect x="{badge_x:.1f}" y="20" width="{badge_w:.1f}" height="15" rx="7.5" fill="{badge_bg}"/>
-    <text x="{badge_x + badge_w / 2:.1f}" y="30.2" text-anchor="middle"
-          font-family="{FONTS['sans']}" font-size="7.6" font-weight="700"
+    <rect x="{badge_x:.1f}" y="26" width="{badge_w:.1f}" height="17" rx="8.5" fill="{badge_bg}"/>
+    <text x="{badge_x + badge_w / 2:.1f}" y="38.2" text-anchor="middle"
+          font-family="{FONTS['sans']}" font-size="8.8" font-weight="700"
           letter-spacing="0.5" fill="{badge_fg}">{status}</text>
 
     <!-- Description -->
     {desc_svg}
 
     <!-- Subtle trailing arrow -->
-    <path d="M 297 42 L 304 42 M 301 39 L 304.5 42 L 301 45"
-          fill="none" stroke="{PALETTE['ink_muted']}" stroke-width="1.3"
+    <path d="M 297 52 L 304 52 M 301 49 L 304.5 52 L 301 55"
+          fill="none" stroke="{PALETTE['ink_muted']}" stroke-width="1.4"
           stroke-linecap="round" stroke-linejoin="round" class="proj-arrow"/>
   </g>
 </svg>"""

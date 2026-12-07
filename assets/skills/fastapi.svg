@@ -1,11 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="86" height="34"
-     viewBox="0 0 86 34" role="img" aria-label="FastAPI">
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="42"
+     viewBox="0 0 86 42" role="img" aria-label="FastAPI">
   <title>FastAPI</title>
-  <rect x="0.5" y="0.5" width="85" height="33" rx="17"
+  <rect x="0.5" y="0.5" width="85" height="41" rx="21"
         fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+  <g transform="translate(2, 3)">
   
       <circle cx="19" cy="17" r="7.5" fill="#009688"/>
       <path d="M 19.6 11.8 L 15.6 17.6 L 18.8 17.6 L 18.1 22.2 L 22.4 16.3 L 19.1 16.3 Z" fill="#FFFFFF"/>
-  <text x="31" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5"
+  </g>
+  <text x="31" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5"
         font-weight="600" fill="#18181F">FastAPI</text>
 </svg>

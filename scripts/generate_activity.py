@@ -257,7 +257,7 @@ def _month_labels(weeks: list[dict[str, Any]]) -> list[tuple[int, str]]:
 def render_activity_svg(data: dict[str, Any]) -> str:
     """Render the GitHub contribution graph SVG from real or fallback data."""
     width = CANVAS_WIDTH
-    height = 112
+    height = 184
     weeks = data.get("weeks", [])[-53:]
     username = esc(data.get("username", "arifdevansari09"))
     source = data.get("source", "fallback")
@@ -275,18 +275,18 @@ def render_activity_svg(data: dict[str, Any]) -> str:
     else:
         right_label = f"@{username} • DATA UNAVAILABLE"
 
-    grid_x = 14
-    grid_y = 38
-    cell_w = 14.5
-    cell_h = 7.2
-    step_x = 18.0
-    step_y = 9.4
+    grid_x = 18
+    grid_y = 48
+    cell_w = 13.5
+    cell_h = 13.5
+    step_x = 16.0
+    step_y = 16.0
 
     month_svg_parts = []
     for wk_idx, abbr in _month_labels(weeks):
         mx = grid_x + wk_idx * step_x
         month_svg_parts.append(
-            f'<text x="{mx:.1f}" y="32" font-family="{FONTS["sans"]}" font-size="8.8" '
+            f'<text x="{mx:.1f}" y="40" font-family="{FONTS["sans"]}" font-size="10.5" '
             f'fill="{PALETTE["grey"]}">{esc(abbr)}</text>'
         )
 
@@ -303,7 +303,7 @@ def render_activity_svg(data: dict[str, Any]) -> str:
             count = int(day.get("contributionCount", 0))
             day_str = esc(day.get("date", ""))
             col_cells.append(
-                f'<rect x="{x:.1f}" y="{y:.1f}" width="{cell_w}" height="{cell_h}" rx="1.8" '
+                f'<rect x="{x:.1f}" y="{y:.1f}" width="{cell_w}" height="{cell_h}" rx="3" '
                 f'fill="{color}"><title>{day_str}: {count} contribution(s)</title></rect>'
             )
         squares_parts.append(
@@ -314,9 +314,9 @@ def render_activity_svg(data: dict[str, Any]) -> str:
 
     # Compact inline legend positioned neatly left of the right-hand label
     legend_x = 640
-    legend_y = 19.5
+    legend_y = 20.5
     legend_cells = "".join(
-        f'<rect x="{legend_x + 25 + i * 11.5}" y="{legend_y - 7}" width="8" height="8" rx="1.6" fill="{c}"/>'
+        f'<rect x="{legend_x + 28 + i * 13}" y="{legend_y - 8}" width="9" height="9" rx="2" fill="{c}"/>'
         for i, c in enumerate(levels)
     )
 
@@ -338,19 +338,19 @@ def render_activity_svg(data: dict[str, Any]) -> str:
         fill="{PALETTE['cream']}" stroke="#E5DEC9" stroke-width="1"/>
 
   <!-- Header -->
-  <rect x="14" y="10" width="3" height="12" rx="1" fill="{PALETTE['blue_primary']}"/>
-  <text x="25" y="19.5" font-family="{FONTS['sans']}" font-size="10.5" font-weight="700"
+  <rect x="14" y="12" width="3" height="14" rx="1" fill="{PALETTE['blue_primary']}"/>
+  <text x="25" y="22.5" font-family="{FONTS['sans']}" font-size="12.5" font-weight="700"
         letter-spacing="2.1" fill="{PALETTE['ink']}">GITHUB ACTIVITY</text>
 
   <!-- Inline scale legend -->
-  <text x="{legend_x}" y="{legend_y}" font-family="{FONTS['sans']}" font-size="8.2"
+  <text x="{legend_x}" y="{legend_y}" font-family="{FONTS['sans']}" font-size="10"
         fill="{PALETTE['grey']}">Less</text>
   {legend_cells}
-  <text x="{legend_x + 85}" y="{legend_y}" font-family="{FONTS['sans']}" font-size="8.2"
+  <text x="{legend_x + 95}" y="{legend_y}" font-family="{FONTS['sans']}" font-size="10"
         fill="{PALETTE['grey']}">More</text>
 
-  <text x="{width - 16}" y="19.5" text-anchor="end" font-family="{FONTS['mono']}"
-        font-size="8.8" font-weight="600" letter-spacing="0.6" fill="{PALETTE['ink_muted']}">{esc(right_label)}</text>
+  <text x="{width - 16}" y="22.5" text-anchor="end" font-family="{FONTS['mono']}"
+        font-size="10" font-weight="600" letter-spacing="0.6" fill="{PALETTE['ink_muted']}">{esc(right_label)}</text>
 
   <!-- Month labels -->
   {"".join(month_svg_parts)}

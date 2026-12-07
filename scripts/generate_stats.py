@@ -86,14 +86,16 @@ def _render_skill_badge(skill: dict[str, Any]) -> tuple[str, int]:
         for ch in raw_label
     )
     width = max(62, int(round(36 + char_units * 7.0 + 10)))
-    height = 34
+    height = 42
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}"
      viewBox="0 0 {width} {height}" role="img" aria-label="{label}">
   <title>{label}</title>
-  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="17"
+  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="21"
         fill="{PALETTE['cream_card']}" stroke="{PALETTE['border']}" stroke-width="1"/>
+  <g transform="translate(2, 3)">
   {_skill_icon(skill.get("icon", "api"))}
-  <text x="31" y="21" font-family="{FONTS['sans']}" font-size="11.5"
+  </g>
+  <text x="31" y="26" font-family="{FONTS['sans']}" font-size="13.5"
         font-weight="600" fill="{PALETTE['ink']}">{label}</text>
 </svg>"""
     return svg, width
@@ -101,12 +103,12 @@ def _render_skill_badge(skill: dict[str, Any]) -> tuple[str, int]:
 
 def generate_skills_label(output_path: Path = ASSETS_DIR / "section-skills.svg") -> Path:
     """Generate the inline | SKILLS section label pill."""
-    width, height = 82, 34
+    width, height = 92, 42
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}"
      viewBox="0 0 {width} {height}" role="img" aria-label="Skills">
-  <rect width="{width}" height="{height}" rx="8" fill="{PALETTE['cream']}"/>
-  <rect x="8" y="10" width="3" height="14" rx="1" fill="{PALETTE['blue_primary']}"/>
-  <text x="19" y="21" font-family="{FONTS['sans']}" font-size="11.5" font-weight="700"
+  <rect width="{width}" height="{height}" rx="10" fill="{PALETTE['cream']}"/>
+  <rect x="9" y="12" width="3" height="18" rx="1" fill="{PALETTE['blue_primary']}"/>
+  <text x="21" y="26" font-family="{FONTS['sans']}" font-size="13" font-weight="700"
         letter-spacing="2.1" fill="{PALETTE['ink']}">SKILLS</text>
 </svg>"""
     return write_svg(output_path, svg)
@@ -116,14 +118,14 @@ def generate_footer(output_path: Path = ASSETS_DIR / "footer.svg") -> Path:
     """Generate the centered editorial footer SVG."""
     profile = load_profile()
     footer_text = esc(profile["footer"]["text"])
-    width, height = CANVAS_WIDTH, 32
+    width, height = CANVAS_WIDTH, 44
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 {width} {height}"
      role="img" aria-label="{footer_text}">
-  <line x1="28" y1="16" x2="342" y2="16" stroke="{PALETTE['divider']}" stroke-width="1"/>
-  <rect x="348" y="3" width="284" height="26" rx="8" fill="{PALETTE['cream']}"/>
-  <text x="{width // 2}" y="20" text-anchor="middle" font-family="{FONTS['sans']}"
-        font-size="10.5" font-weight="600" letter-spacing="3.2" fill="{PALETTE['ink']}">{footer_text}</text>
-  <line x1="638" y1="16" x2="{width - 28}" y2="16" stroke="{PALETTE['divider']}" stroke-width="1"/>
+  <line x1="28" y1="22" x2="342" y2="22" stroke="{PALETTE['divider']}" stroke-width="1"/>
+  <rect x="348" y="5" width="284" height="34" rx="10" fill="{PALETTE['cream']}"/>
+  <text x="{width // 2}" y="27" text-anchor="middle" font-family="{FONTS['sans']}"
+        font-size="12" font-weight="600" letter-spacing="3.2" fill="{PALETTE['ink']}">{footer_text}</text>
+  <line x1="638" y1="22" x2="{width - 28}" y2="22" stroke="{PALETTE['divider']}" stroke-width="1"/>
 </svg>"""
     return write_svg(output_path, svg)
 
