@@ -8,5 +8,13 @@
     { "label": "Git", "icon": "git" },
     { "label": "AWS", "icon": "aws" },
     { "label": "REST APIs", "icon": "rest-apis" }
+  ],
+  "categories": [
+    { "name": "AI / ML", "items": ["Machine Learning", "NLP", "LLM Integration", "Prompt Engineering", "AI Workflow Design"] },
+    { "name": "Data", "items": ["Python", "Pandas", "NumPy", "SQL", "Data Visualization", "Data Pipelines"] },
+    { "name": "Web & Backend", "items": ["React", "JavaScript", "HTML/CSS", "REST APIs", "PostgreSQL", "Supabase", "Python Backend"] },
+    { "name": "Cloud", "items": ["AWS EC2", "S3", "IAM", "Cloud Architecture", "Serverless Concepts"] },
+    { "name": "Languages & Tools", "items": ["Python", "Java", "JavaScript", "Git", "GitHub", "VS Code", "Postman"] },
+    { "name": "CS Core", "items": ["Data Structures & Algorithms", "OOP", "System Design", "SDLC"] }
   ]
 }

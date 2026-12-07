@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 980 368"
+     role="img" aria-label="Tech Stack — AI / ML, Data, Web &amp; Backend, Cloud, Languages &amp; Tools, CS Core">
+  <title>Tech Stack — AI / ML, Data, Web &amp; Backend, Cloud, Languages &amp; Tools, CS Core</title>
+
+  <rect x="14" y="12" width="9" height="9" rx="1" fill="#1847DE"/>
+  <text x="30" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.2" fill="#18181F">TECH STACK</text>
+  <text x="966" y="21" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#6F6858">RESUME · 6 DOMAINS · 34 SKILLS</text>
+  <line x1="14" y1="36" x2="966" y2="36" stroke="#E5DEC9" stroke-width="1"/>
+
+  <g transform="translate(14, 48)">
+    <rect x="0.5" y="0.5" width="307" height="151" rx="14" fill="#FBF7EC" stroke="#E5DEC9"/>
+    <text x="16" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#1847DE" fill-opacity="0.75">01</text>
+    <text x="34" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#1847DE">AI / ML</text>
+    <text x="292" y="22" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8E8676">5</text>
+    <g class="chip" transform="translate(16, 36)">
+      <rect x="0.5" y="0.5" width="123" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">Machine Learning</text>
+    </g>
+    <g class="chip" transform="translate(146, 36)">
+      <rect x="0.5" y="0.5" width="44" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">NLP</text>
+    </g>
+    <g class="chip" transform="translate(16, 64)">
+      <rect x="0.5" y="0.5" width="120" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">LLM Integration</text>
+    </g>
+    <g class="chip" transform="translate(143, 64)">
+      <rect x="0.5" y="0.5" width="137" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">Prompt Engineering</text>
+    </g>
+    <g class="chip" transform="translate(16, 92)">
+      <rect x="0.5" y="0.5" width="139" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">AI Workflow Design</text>
+    </g>
+  </g>
+  <g transform="translate(336, 48)">
+    <rect x="0.5" y="0.5" width="307" height="151" rx="14" fill="#FBF7EC" stroke="#E5DEC9"/>
+    <text x="16" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#1847DE" fill-opacity="0.75">02</text>
+    <text x="34" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#1847DE">DATA</text>
+    <text x="292" y="22" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8E8676">6</text>
+    <g class="chip" transform="translate(16, 36)">
+      <rect x="0.5" y="0.5" width="60" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">Python</text>
+    </g>
+    <g class="chip" transform="translate(83, 36)">
+      <rect x="0.5" y="0.5" width="60" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">Pandas</text>
+    </g>
+    <g class="chip" transform="translate(150, 36)">
+      <rect x="0.5" y="0.5" width="59" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">NumPy</text>
+    </g>
+    <g class="chip" transform="translate(216, 36)">
+      <rect x="0.5" y="0.5" width="44" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">SQL</text>
+    </g>
+    <g class="chip" transform="translate(16, 64)">
+      <rect x="0.5" y="0.5" width="134" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">Data Visualization</text>
+    </g>
+    <g class="chip" transform="translate(157, 64)">
+      <rect x="0.5" y="0.5" width="109" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">Data Pipelines</text>
+    </g>
+  </g>
+  <g transform="translate(658, 48)">
+    <rect x="0.5" y="0.5" width="307" height="151" rx="14" fill="#FBF7EC" stroke="#E5DEC9"/>
+    <text x="16" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#1847DE" fill-opacity="0.75">03</text>
+    <text x="34" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#1847DE">WEB &amp; BACKEND</text>
+    <text x="292" y="22" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8E8676">7</text>
+    <g class="chip" transform="translate(16, 36)">
+      <rect x="0.5" y="0.5" width="54" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">React</text>
+    </g>
+    <g class="chip" transform="translate(77, 36)">
+      <rect x="0.5" y="0.5" width="87" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">JavaScript</text>
+    </g>
+    <g class="chip" transform="translate(171, 36)">
+      <rect x="0.5" y="0.5" width="81" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">HTML/CSS</text>
+    </g>
+    <g class="chip" transform="translate(16, 64)">
+      <rect x="0.5" y="0.5" width="84" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">REST APIs</text>
+    </g>
+    <g class="chip" transform="translate(107, 64)">
+      <rect x="0.5" y="0.5" width="89" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">PostgreSQL</text>
+    </g>
+    <g class="chip" transform="translate(203, 64)">
+      <rect x="0.5" y="0.5" width="73" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">Supabase</text>
+    </g>
+    <g class="chip" transform="translate(16, 92)">
+      <rect x="0.5" y="0.5" width="109" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">Python Backend</text>
+    </g>
+  </g>
+  <g transform="translate(14, 214)">
+    <rect x="0.5" y="0.5" width="307" height="151" rx="14" fill="#FBF7EC" stroke="#E5DEC9"/>
+    <text x="16" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#1847DE" fill-opacity="0.75">04</text>
+    <text x="34" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#1847DE">CLOUD</text>
+    <text x="292" y="22" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8E8676">5</text>
+    <g class="chip" transform="translate(16, 36)">
+      <rect x="0.5" y="0.5" width="72" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">AWS EC2</text>
+    </g>
+    <g class="chip" transform="translate(95, 36)">
+      <rect x="0.5" y="0.5" width="37" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">S3</text>
+    </g>
+    <g class="chip" transform="translate(139, 36)">
+      <rect x="0.5" y="0.5" width="46" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">IAM</text>
+    </g>
+    <g class="chip" transform="translate(16, 64)">
+      <rect x="0.5" y="0.5" width="134" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">Cloud Architecture</text>
+    </g>
+    <g class="chip" transform="translate(16, 92)">
+      <rect x="0.5" y="0.5" width="140" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">Serverless Concepts</text>
+    </g>
+  </g>
+  <g transform="translate(336, 214)">
+    <rect x="0.5" y="0.5" width="307" height="151" rx="14" fill="#FBF7EC" stroke="#E5DEC9"/>
+    <text x="16" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#1847DE" fill-opacity="0.75">05</text>
+    <text x="34" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#1847DE">LANGUAGES &amp; TOOLS</text>
+    <text x="292" y="22" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8E8676">7</text>
+    <g class="chip" transform="translate(16, 36)">
+      <rect x="0.5" y="0.5" width="60" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">Python</text>
+    </g>
+    <g class="chip" transform="translate(83, 36)">
+      <rect x="0.5" y="0.5" width="48" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">Java</text>
+    </g>
+    <g class="chip" transform="translate(138, 36)">
+      <rect x="0.5" y="0.5" width="87" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">JavaScript</text>
+    </g>
+    <g class="chip" transform="translate(232, 36)">
+      <rect x="0.5" y="0.5" width="42" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">Git</text>
+    </g>
+    <g class="chip" transform="translate(16, 64)">
+      <rect x="0.5" y="0.5" width="62" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">GitHub</text>
+    </g>
+    <g class="chip" transform="translate(85, 64)">
+      <rect x="0.5" y="0.5" width="66" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">VS Code</text>
+    </g>
+    <g class="chip" transform="translate(158, 64)">
+      <rect x="0.5" y="0.5" width="70" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">Postman</text>
+    </g>
+  </g>
+  <g transform="translate(658, 214)">
+    <rect x="0.5" y="0.5" width="307" height="151" rx="14" fill="#FBF7EC" stroke="#E5DEC9"/>
+    <text x="16" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#1847DE" fill-opacity="0.75">06</text>
+    <text x="34" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#1847DE">CS CORE</text>
+    <text x="292" y="22" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8E8676">4</text>
+    <g class="chip" transform="translate(16, 36)">
+      <rect x="0.5" y="0.5" width="199" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">Data Structures &amp; Algorithms</text>
+    </g>
+    <g class="chip" transform="translate(222, 36)">
+      <rect x="0.5" y="0.5" width="44" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">OOP</text>
+    </g>
+    <g class="chip" transform="translate(16, 64)">
+      <rect x="0.5" y="0.5" width="106" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">System Design</text>
+    </g>
+    <g class="chip" transform="translate(129, 64)">
+      <rect x="0.5" y="0.5" width="52" height="20" rx="10.5" fill="#FFFFFF" stroke="#E7E0D0"/>
+      <text x="11" y="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#2E2E38">SDLC</text>
+    </g>
+  </g>
+</svg>

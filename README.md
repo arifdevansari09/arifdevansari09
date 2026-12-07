@@ -29,5 +29,9 @@
 </p>
 
 <p align="center">
-  <a href="mailto:arifansaririsi@gmail.com"><img src="assets/footer.svg" width="100%" alt="CONNECT • COLLABORATE • BUILD"></a>
+  <img src="assets/tech-stack.svg" width="100%" alt="Tech Stack — AI/ML, Data, Web &amp; Backend, Cloud, Languages &amp; Tools, CS Core">
+</p>
+
+<p align="center">
+  <a href="mailto:arifansaririsu@gmail.com"><img src="assets/connect/email.svg" width="33%" alt="Email — arifansaririsu@gmail.com"></a><a href="https://www.linkedin.com/in/arif-ansari-016298446"><img src="assets/connect/linkedin.svg" width="33%" alt="LinkedIn — Arif Ansari"></a><a href="https://www.instagram.com/parinda_00_1"><img src="assets/connect/instagram.svg" width="33%" alt="Instagram — @parinda_00_1"></a>
 </p>
