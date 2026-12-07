@@ -109,10 +109,17 @@ function cardSvg({ title, tag, lines, icon, index, repo }) {
       55% { transform: translateY(0); opacity: 1; filter: drop-shadow(0 0 14px rgba(24,71,222,0.45)); }
       100% { transform: translateY(0); opacity: 1; filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
     }
+    .proj-pulse { animation: hoverPulse 6.5s ease-in-out ${(0.4 + index * 0.5).toFixed(2)}s infinite; }
+    @keyframes hoverPulse {
+      0%, 82%, 100% { transform: translateY(0); filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
+      87% { transform: translateY(-4px); filter: drop-shadow(0 8px 16px rgba(24,71,222,0.45)); }
+      94% { transform: translateY(0); filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
+    }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
 
   <g class="proj-card">
+   <g class="proj-pulse">
     <rect x="4.5" y="0.5" width="471" height="167" rx="16"
           fill="#FBF7EC" stroke="#E5DEC9" stroke-width="1"/>
 
@@ -142,6 +149,7 @@ function cardSvg({ title, tag, lines, icon, index, repo }) {
     <path d="M 435 147 L 449 133 M 437.5 133 H 449 V 144.5"
           fill="none" stroke="#1847DE" stroke-width="1.7"
           stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
   </g>
 </svg>
 `;
@@ -195,7 +203,7 @@ async function main() {
   for (let i = 0; i < cards.length; i += 2) {
     const pair = cards.slice(i, i + 2);
     const imgs = pair.map((c) =>
-      `<a href="https://github.com/${OWNER}/${c.name}"><img src="${c.file}?v=3" width="49.5%" alt="${xmlEsc(`${c.title} — ${c.tag}`)}"></a>`,
+      `<a href="https://github.com/${OWNER}/${c.name}"><img src="${c.file}?v=4" width="49.5%" alt="${xmlEsc(`${c.title} — ${c.tag}`)}"></a>`,
     ).join('');
     rows.push(`<p align="center">\n  ${imgs}\n</p>`);
   }

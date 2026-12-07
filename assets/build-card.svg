@@ -13,10 +13,17 @@
       55% { transform: translateY(0); opacity: 1; filter: drop-shadow(0 0 14px rgba(24,71,222,0.5)); }
       100% { transform: translateY(0); opacity: 1; filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
     }
+    .card-pulse { animation: hoverPulse 6.5s ease-in-out 0.2s infinite; }
+    @keyframes hoverPulse {
+      0%, 82%, 100% { transform: translateY(0); filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
+      87% { transform: translateY(-4px); filter: drop-shadow(0 8px 16px rgba(24,71,222,0.45)); }
+      94% { transform: translateY(0); filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
+    }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
 
   <g class="card-in">
+  <g class="card-pulse">
   <g clip-path="url(#card-clip-build)">
     <rect x="4" width="318" height="158" fill="#1847DE"/>
     <rect x="4.5" y="0.5" width="317" height="157" rx="11.5"
@@ -43,5 +50,6 @@
       <path d="M17.5 23.5 L22 28 L30.5 18.5"/>
     </g>
     </g>
+  </g>
   </g>
 </svg>

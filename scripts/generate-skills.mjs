@@ -32,7 +32,9 @@ const tiles = data.tiles.map((tile, i) => {
   const x = +(MX + (i % COLS) * (TW + GX)).toFixed(2);
   const y = Math.floor(i / COLS) * (TH + 12);
   const delay = (i * 0.06).toFixed(2);
+  const pulse = (0.3 + i * 0.35).toFixed(2);
   return `  <g transform="translate(${x}, ${y})">
+    <g class="tile-pulse" style="animation-delay: ${pulse}s">
     <g class="tile-in" style="animation-delay: ${delay}s">
     <rect x="0.5" y="0.5" width="${TW - 1}" height="${TH - 1}" rx="20"
           fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
@@ -42,6 +44,7 @@ const tiles = data.tiles.map((tile, i) => {
       </g>
     </g>
     <text x="56" y="38" ${SANS} font-size="15" font-weight="600" fill="#18181F">${xmlEsc(tile.label)}</text>
+    </g>
     </g>
   </g>`;
 }).join('\n');
@@ -56,6 +59,12 @@ fs.writeFileSync(path.join(ROOT, 'assets', 'skills.svg'), `<svg xmlns="http://ww
       0% { opacity: 0; transform: translateY(5px); filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
       55% { opacity: 1; transform: translateY(0); filter: drop-shadow(0 0 9px rgba(24,71,222,0.55)); }
       100% { opacity: 1; transform: translateY(0); filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
+    }
+    .tile-pulse { animation: hoverPulse 6s ease-in-out infinite; }
+    @keyframes hoverPulse {
+      0%, 82%, 100% { transform: translateY(0); filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
+      87% { transform: translateY(-3px); filter: drop-shadow(0 6px 12px rgba(24,71,222,0.5)); }
+      94% { transform: translateY(0); filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
     }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
