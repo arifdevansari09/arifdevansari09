@@ -25,9 +25,6 @@ REQUIRED_SVGS = [
     "learn-card.svg",
     "github-activity.svg",
     "section-projects.svg",
-    "project-patchguard.svg",
-    "project-stock-ai.svg",
-    "project-experiments.svg",
     "section-skills.svg",
     "footer.svg",
 ]
@@ -86,6 +83,9 @@ def validate_all() -> list[str]:
 
     for name in REQUIRED_SVGS:
         errors.extend(validate_svg_file(ASSETS_DIR / name))
+
+    for proj in projects.get("projects", []):
+        errors.extend(validate_svg_file(ASSETS_DIR / proj["filename"]))
 
     for skill in profile.get("skills", []):
         errors.extend(validate_svg_file(SKILLS_DIR / f"{skill['id']}.svg"))

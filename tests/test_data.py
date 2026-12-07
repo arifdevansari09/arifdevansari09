@@ -37,7 +37,7 @@ class TestProfileAndProjectsData(unittest.TestCase):
         names = [p["name"] for p in projects]
         self.assertEqual(
             names,
-            ["PatchGuard AI", "AI Stock Research Assistant", "Developer Experiments"],
+            ["SmartNote AI", "Inventory Management", "Cosmic Watch"],
         )
         # Ensure JSON files parse cleanly from disk
         self.assertTrue(PROFILE_DATA_PATH.exists())

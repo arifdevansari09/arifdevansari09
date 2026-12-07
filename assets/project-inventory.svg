@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 326 108"
-     role="img" aria-label="PatchGuard AI (IN PROGRESS)">
-  <title>PatchGuard AI — IN PROGRESS</title>
+     role="img" aria-label="Inventory Management (JAVA SPRING BOOT)">
+  <title>Inventory Management — JAVA SPRING BOOT</title>
   <style>
     .proj-card {
-      animation: projIn 0.55s ease-out 0.00s both;
+      animation: projIn 0.55s ease-out 0.12s both;
     }
     .proj-arrow {
-      animation: arrowNudge 3.2s ease-in-out 0.00s infinite;
+      animation: arrowNudge 3.2s ease-in-out 0.12s infinite;
     }
     @keyframes projIn {
       0% { transform: translateY(3px); opacity: 0.94; }
@@ -35,15 +35,15 @@
 
     <!-- Title and status pill -->
     <text x="76" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.6"
-          font-weight="700" fill="#18181F">PatchGuard AI</text>
-    <rect x="187.1" y="26" width="75.6" height="17" rx="8.5" fill="#DCE4FA"/>
-    <text x="224.9" y="38.2" text-anchor="middle"
+          font-weight="700" fill="#18181F">Inventory Management</text>
+    <rect x="236.0" y="26" width="103.6" height="17" rx="8.5" fill="#FCE4E4"/>
+    <text x="287.8" y="38.2" text-anchor="middle"
           font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700"
-          letter-spacing="0.5" fill="#1847DE">IN PROGRESS</text>
+          letter-spacing="0.5" fill="#B91C1C">JAVA SPRING BOOT</text>
 
     <!-- Description -->
-    <text x="76" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#55555C">Requirement-aware verification</text>
-  <text x="76" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#55555C">for AI-assisted development</text>
+    <text x="76" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#55555C">Backend inventory system built with</text>
+  <text x="76" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#55555C">Spring Boot, REST APIs &amp; SQL</text>
 
     <!-- Subtle trailing arrow -->
     <path d="M 297 52 L 304 52 M 301 49 L 304.5 52 L 301 55"

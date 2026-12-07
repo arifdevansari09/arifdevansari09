@@ -43,7 +43,7 @@ def generate_readme(output_path: Path = ROOT_DIR / "README.md") -> Path:
         project_imgs.append(_wrap_link(img, proj.get("url")))
 
     skill_imgs = [
-        f'<img src="assets/skills/{skill["id"]}.svg" height="32" alt="{skill["label"]}">'
+        f'<img src="assets/skills/{skill["id"]}.svg" height="42" alt="{skill["label"]}">'
         for skill in profile["skills"]
     ]
 
@@ -65,7 +65,7 @@ def generate_readme(output_path: Path = ROOT_DIR / "README.md") -> Path:
 </p>
 
 <p align="center">
-  <img src="assets/section-skills.svg" height="32" alt="Skills">
+  <img src="assets/section-skills.svg" height="42" alt="Skills">
   {" ".join(skill_imgs)}
 </p>
 

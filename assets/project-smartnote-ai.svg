@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 326 108"
-     role="img" aria-label="Developer Experiments (LEARNING)">
-  <title>Developer Experiments — LEARNING</title>
+     role="img" aria-label="SmartNote AI (ACTIVE)">
+  <title>SmartNote AI — ACTIVE</title>
   <style>
     .proj-card {
-      animation: projIn 0.55s ease-out 0.24s both;
+      animation: projIn 0.55s ease-out 0.00s both;
     }
     .proj-arrow {
-      animation: arrowNudge 3.2s ease-in-out 0.24s infinite;
+      animation: arrowNudge 3.2s ease-in-out 0.00s infinite;
     }
     @keyframes projIn {
       0% { transform: translateY(3px); opacity: 0.94; }
@@ -34,16 +34,16 @@
     </g>
 
     <!-- Title and status pill -->
-    <text x="76" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2"
-          font-weight="700" fill="#18181F">Developer Experiments</text>
-    <rect x="230.9" y="26" width="58.8" height="17" rx="8.5" fill="#FEF0C7"/>
-    <text x="260.3" y="38.2" text-anchor="middle"
+    <text x="76" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.6"
+          font-weight="700" fill="#18181F">SmartNote AI</text>
+    <rect x="178.9" y="26" width="47.6" height="17" rx="8.5" fill="#DCE4FA"/>
+    <text x="202.7" y="38.2" text-anchor="middle"
           font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700"
-          letter-spacing="0.5" fill="#A16207">LEARNING</text>
+          letter-spacing="0.5" fill="#1847DE">ACTIVE</text>
 
     <!-- Description -->
-    <text x="76" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#55555C">Small builds across Python, backend</text>
-  <text x="76" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#55555C">and AI/ML</text>
+    <text x="76" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#55555C">AI-powered note-taking app with</text>
+  <text x="76" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#55555C">smart search and summarization</text>
 
     <!-- Subtle trailing arrow -->
     <path d="M 297 52 L 304 52 M 301 49 L 304.5 52 L 301 55"
