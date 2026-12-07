@@ -121,11 +121,11 @@ function cardSvg({ title, tag, lines, icon, index, repo }) {
   <g class="proj-card">
    <g class="proj-pulse">
     <rect x="4.5" y="0.5" width="471" height="167" rx="16"
-          fill="#FBF7EC" stroke="#E5DEC9" stroke-width="1"/>
+          fill="#FBF7EC" stroke="#1847DE" stroke-width="1"/>
 
     <!-- Emblem chip -->
     <rect class="emblem" x="28" y="28" width="46" height="46" rx="12"
-          fill="#F1EBDC" stroke="#E3DBC9"/>
+          fill="#F1EBDC" stroke="#1847DE"/>
     <g transform="translate(36, 36)" fill="none" stroke="#1847DE"
        stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       ${(ICONS[icon] || ICONS.code).trim()}
@@ -203,7 +203,7 @@ async function main() {
   for (let i = 0; i < cards.length; i += 2) {
     const pair = cards.slice(i, i + 2);
     const imgs = pair.map((c) =>
-      `<a href="https://github.com/${OWNER}/${c.name}"><img src="${c.file}?v=7" width="49.5%" alt="${xmlEsc(`${c.title} — ${c.tag}`)}"></a>`,
+      `<a href="https://github.com/${OWNER}/${c.name}"><img src="${c.file}?v=8" width="49.5%" alt="${xmlEsc(`${c.title} — ${c.tag}`)}"></a>`,
     ).join('');
     rows.push(`<p align="center">\n  ${imgs}\n</p>`);
   }

@@ -175,7 +175,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 $
   </style>
 
   <rect x="0.5" y="0.5" width="979" height="${H - 1}" rx="16"
-        fill="#F7F3E9" stroke="#E5DEC9" stroke-width="1"/>
+        fill="#F7F3E9" stroke="#1847DE" stroke-width="1"/>
   <rect class="panel-ring" x="0.5" y="0.5" width="979" height="${H - 1}" rx="16"
         fill="none" stroke="#1847DE" stroke-width="1.5"/>
 

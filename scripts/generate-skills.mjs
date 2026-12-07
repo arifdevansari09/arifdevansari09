@@ -37,7 +37,7 @@ const tiles = data.tiles.map((tile, i) => {
     <g class="tile-pulse" style="animation-delay: ${pulse}s">
     <g class="tile-in" style="animation-delay: ${delay}s">
     <rect x="0.5" y="0.5" width="${TW - 1}" height="${TH - 1}" rx="20"
-          fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+          fill="#FAF6EC" stroke="#1847DE" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
       <g transform="translate(2, 3)">
       ${iconFor(tile.icon)}

@@ -21,7 +21,7 @@
     <g class="tile-pulse" style="animation-delay: 0.30s">
     <g class="tile-in" style="animation-delay: 0.00s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
-          fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+          fill="#FAF6EC" stroke="#1847DE" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
       <g transform="translate(2, 3)">
       <path d="M 18.8 9.5 C 15.6 9.5 15.8 10.9 15.8 10.9 L 15.8 12.4 L 19.0 12.4 L 19.0 13.0 L 14.4 13.0 C 14.4 13.0 12.2 12.7 12.2 16.0 C 12.2 19.3 14.1 19.1 14.1 19.1 L 15.3 19.1 L 15.3 17.4 C 15.3 17.4 15.2 15.5 17.1 15.5 L 20.2 15.5 C 20.2 15.5 22.0 15.5 22.0 13.8 L 22.0 11.1 C 22.0 11.1 22.3 9.5 18.8 9.5 Z" fill="#3776AB"/>
@@ -38,7 +38,7 @@
     <g class="tile-pulse" style="animation-delay: 0.65s">
     <g class="tile-in" style="animation-delay: 0.06s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
-          fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+          fill="#FAF6EC" stroke="#1847DE" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
       <g transform="translate(2, 3)">
       <path d="M 16 9.5 C 15 11 17 11.5 16 13" stroke="#5382A1" stroke-width="1.1" fill="none" stroke-linecap="round"/>
@@ -56,7 +56,7 @@
     <g class="tile-pulse" style="animation-delay: 1.00s">
     <g class="tile-in" style="animation-delay: 0.12s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
-          fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+          fill="#FAF6EC" stroke="#1847DE" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
       <g transform="translate(2, 3)">
       <rect x="12" y="10" width="14" height="14" rx="2.2" fill="#F7DF1E"/>
@@ -72,7 +72,7 @@
     <g class="tile-pulse" style="animation-delay: 1.35s">
     <g class="tile-in" style="animation-delay: 0.18s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
-          fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+          fill="#FAF6EC" stroke="#1847DE" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
       <g transform="translate(2, 3)">
       <circle cx="19" cy="17" r="7.5" fill="#009688"/>
@@ -87,7 +87,7 @@
     <g class="tile-pulse" style="animation-delay: 1.70s">
     <g class="tile-in" style="animation-delay: 0.24s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
-          fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+          fill="#FAF6EC" stroke="#1847DE" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
       <g transform="translate(2, 3)">
       <ellipse cx="19" cy="12.2" rx="6.2" ry="2.2" fill="#2563EB"/>
@@ -105,7 +105,7 @@
     <g class="tile-pulse" style="animation-delay: 2.05s">
     <g class="tile-in" style="animation-delay: 0.30s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
-          fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+          fill="#FAF6EC" stroke="#1847DE" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
       <g transform="translate(2, 3)">
       <rect x="14.5" y="13.5" width="2.5" height="2.3" rx="0.3" fill="#2496ED"/>
@@ -125,7 +125,7 @@
     <g class="tile-pulse" style="animation-delay: 2.40s">
     <g class="tile-in" style="animation-delay: 0.36s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
-          fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+          fill="#FAF6EC" stroke="#1847DE" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
       <g transform="translate(2, 3)">
       <ellipse cx="19" cy="18.0" rx="5.2" ry="6.2" fill="#1F2937"/>
@@ -146,7 +146,7 @@
     <g class="tile-pulse" style="animation-delay: 2.75s">
     <g class="tile-in" style="animation-delay: 0.42s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
-          fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+          fill="#FAF6EC" stroke="#1847DE" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
       <g transform="translate(2, 3)">
       <rect x="13.5" y="11.5" width="11" height="11" rx="2" transform="rotate(45 19 17)" fill="#F05032"/>
@@ -164,7 +164,7 @@
     <g class="tile-pulse" style="animation-delay: 3.10s">
     <g class="tile-in" style="animation-delay: 0.48s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
-          fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+          fill="#FAF6EC" stroke="#1847DE" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
       <g transform="translate(2, 3)">
       <path d="M 14.2 18.8 C 12.5 18.8 11.6 17.6 11.8 16.2 C 12.0 15.0 13.0 14.2 14.1 14.2 C 14.6 12.3 16.5 11.2 18.6 11.4 C 20.7 11.6 22.3 13.0 22.6 14.9 C 24.3 15.0 25.6 16.1 25.5 17.4 C 25.4 18.5 24.3 18.8 23.0 18.8 Z"
@@ -183,7 +183,7 @@
     <g class="tile-pulse" style="animation-delay: 3.45s">
     <g class="tile-in" style="animation-delay: 0.54s">
     <rect x="0.5" y="0.5" width="175" height="65" rx="20"
-          fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+          fill="#FAF6EC" stroke="#1847DE" stroke-width="1"/>
     <g transform="translate(-6.3, -5) scale(1.9)">
       <g transform="translate(2, 3)">
       <path d="M 15.5 11.8 C 14.0 11.8 13.8 12.6 13.8 13.8 L 13.8 15.4 C 13.8 16.4 13.0 16.9 12.3 17.0 C 13.0 17.1 13.8 17.6 13.8 18.6 L 13.8 20.2 C 13.8 21.4 14.0 22.2 15.5 22.2"
