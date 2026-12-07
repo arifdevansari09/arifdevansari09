@@ -139,10 +139,19 @@ for (let s = 0; s < 60; s++) {
 const snakePath = pts.map(([c, r], n) => `${n === 0 ? 'M' : 'L'} ${cx(c)} ${cy(r)}`).join(' ');
 
 const SNAKE_DUR = '40s';
-const snakeSegs = [0.12, 0.24, 0.36, 0.48, 0.6]
-  .map((t, n) => `<g class="snake-seg">
-      <animateMotion dur="${SNAKE_DUR}" begin="-${t}s" repeatCount="indefinite" path="${snakePath}"/>
-      <rect x="-4" y="-4" width="8" height="8" rx="2.2" fill="#1847DE" opacity="${(0.62 - n * 0.11).toFixed(2)}"/>
+const BODY_SEGS = 7;
+const GROW_EVERY = 3.5, GROW_CYCLE = 30;
+const snakeCss = Array.from({ length: BODY_SEGS }, (_, k) => {
+  const p = (((k + 1) * GROW_EVERY) / GROW_CYCLE) * 100;
+  return `.seg${k} { animation: grow${k} ${GROW_CYCLE}s linear infinite; }
+    @keyframes grow${k} {
+      0%, ${(p - 0.01).toFixed(2)}% { opacity: 0; }
+      ${p.toFixed(2)}%, 100% { opacity: 1; }
+    }`;
+}).join('\n    ');
+const snakeSegs = Array.from({ length: BODY_SEGS }, (_, n) => `<g class="seg${n}">
+      <animateMotion dur="${SNAKE_DUR}" begin="-${(0.12 * (n + 1)).toFixed(2)}s" repeatCount="indefinite" path="${snakePath}"/>
+      <rect x="-4" y="-4" width="8" height="8" rx="2.2" fill="#133CC7"/>
     </g>`)
   .join('\n    ');
 
@@ -162,6 +171,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 $
       96% { stroke-opacity: 0; }
     }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+    ${snakeCss}
   </style>
 
   <rect x="0.5" y="0.5" width="979" height="${H - 1}" rx="16"
@@ -194,14 +204,13 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 $
   <g>
     <g class="snake-head">
       <animateMotion dur="${SNAKE_DUR}" repeatCount="indefinite" path="${snakePath}"/>
-      <rect x="-7" y="-7" width="14" height="14" rx="4" fill="#1847DE" opacity="0.18"/>
-      <rect x="-5.2" y="-5.2" width="10.4" height="10.4" rx="2.8" fill="#1847DE" stroke="#F7F3E9" stroke-width="1.6"/>
+      <rect x="-5.6" y="-5.6" width="11.2" height="11.2" rx="3" fill="#133CC7" stroke="#F7F3E9" stroke-width="1.6"/>
     </g>
     ${snakeSegs}
   </g>
 </svg>
 `;
 
-const out = path.join(ROOT, 'assets', 'contribution-grid.svg');
+const out = path.join(ROOT, 'assets', 'contribution-map.svg');
 fs.writeFileSync(out, svg);
-console.log(`contribution-grid.svg: ${fmt(total)} total, ${activeDays}/${days.length} days, streak ${current} (longest ${longest}), busiest ${fmt(busiest.count)} on ${busiestLabel}, ${cols.length} weeks, snake ${pts.length} legs`);
+console.log(`contribution-map.svg: ${fmt(total)} total, ${activeDays}/${days.length} days, streak ${current} (longest ${longest}), busiest ${fmt(busiest.count)} on ${busiestLabel}, ${cols.length} weeks, snake ${pts.length} legs`);
