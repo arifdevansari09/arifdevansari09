@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 326 84"
+     role="img" aria-label="Developer Experiments (LEARNING)">
+  <title>Developer Experiments — LEARNING</title>
+  <style>
+    .proj-card {
+      animation: projIn 0.55s ease-out 0.24s both;
+    }
+    .proj-arrow {
+      animation: arrowNudge 3.2s ease-in-out 0.24s infinite;
+    }
+    @keyframes projIn {
+      0% { transform: translateY(3px); opacity: 0.94; }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+    @keyframes arrowNudge {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(2.5px); }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+  </style>
+
+  <g transform="translate(4, 0)" class="proj-card">
+    <rect x="0.5" y="0.5" width="317" height="83" rx="10"
+          fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+
+    <!-- Dark emblem box -->
+    <rect x="14" y="19" width="46" height="46" rx="9" fill="#131826"/>
+    
+    <rect x="26.5" y="33" width="21" height="14" rx="2" fill="#232B42"
+          stroke="#9BB5FF" stroke-width="1.3"/>
+    <path d="M 24 49.5 L 50 49.5" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round"/>
+    <rect x="30" y="36.5" width="14" height="7" rx="1" fill="#3B6CF0" fill-opacity="0.45"/>
+
+    <!-- Title and status pill -->
+    <text x="72" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2"
+          font-weight="700" fill="#18181F">Developer Experiments</text>
+    <rect x="208.3" y="20" width="58.8" height="15" rx="7.5" fill="#FEF0C7"/>
+    <text x="237.7" y="30.2" text-anchor="middle"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.6" font-weight="700"
+          letter-spacing="0.5" fill="#A16207">LEARNING</text>
+
+    <!-- Description -->
+    <text x="72" y="49" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#55555C">Small builds across Python, backend</text>
+  <text x="72" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#55555C">and AI/ML</text>
+
+    <!-- Subtle trailing arrow -->
+    <path d="M 297 42 L 304 42 M 301 39 L 304.5 42 L 301 45"
+          fill="none" stroke="#55555C" stroke-width="1.3"
+          stroke-linecap="round" stroke-linejoin="round" class="proj-arrow"/>
+  </g>
+</svg>

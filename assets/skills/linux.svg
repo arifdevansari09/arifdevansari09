@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="34"
+     viewBox="0 0 75 34" role="img" aria-label="Linux">
+  <title>Linux</title>
+  <rect x="0.5" y="0.5" width="74" height="33" rx="17"
+        fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+  
+      <ellipse cx="19" cy="18.0" rx="5.2" ry="6.2" fill="#1F2937"/>
+      <ellipse cx="19" cy="19.2" rx="3.3" ry="4.4" fill="#F9FAFB"/>
+      <circle cx="19" cy="13.2" r="3.4" fill="#1F2937"/>
+      <circle cx="17.8" cy="12.6" r="0.8" fill="#FFFFFF"/>
+      <circle cx="20.2" cy="12.6" r="0.8" fill="#FFFFFF"/>
+      <polygon points="17.6,14.1 20.4,14.1 19.0,15.6" fill="#F59E0B"/>
+      <ellipse cx="16.4" cy="23.6" rx="1.8" ry="0.9" fill="#F59E0B"/>
+      <ellipse cx="21.6" cy="23.6" rx="1.8" ry="0.9" fill="#F59E0B"/>
+  <text x="31" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5"
+        font-weight="600" fill="#18181F">Linux</text>
+</svg>

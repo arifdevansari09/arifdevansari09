@@ -1,0 +1,43 @@
+{
+  "projects": [
+    {
+      "id": "patchguard",
+      "filename": "project-patchguard.svg",
+      "name": "PatchGuard AI",
+      "status": "IN PROGRESS",
+      "status_theme": "blue",
+      "description_lines": [
+        "Requirement-aware verification",
+        "for AI-assisted development"
+      ],
+      "icon": "shield",
+      "url": ""
+    },
+    {
+      "id": "stock-ai",
+      "filename": "project-stock-ai.svg",
+      "name": "AI Stock Research Assistant",
+      "status": "CONCEPT",
+      "status_theme": "red",
+      "description_lines": [
+        "Research workflows, market signals",
+        "and risk-aware insights"
+      ],
+      "icon": "chart",
+      "url": ""
+    },
+    {
+      "id": "experiments",
+      "filename": "project-experiments.svg",
+      "name": "Developer Experiments",
+      "status": "LEARNING",
+      "status_theme": "yellow",
+      "description_lines": [
+        "Small builds across Python, backend",
+        "and AI/ML"
+      ],
+      "icon": "terminal",
+      "url": ""
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 326 104"
+     role="img" aria-label="BUILD → PatchGuard AI">
+  <title>BUILD → PatchGuard AI</title>
+  <defs>
+    <clipPath id="card-clip-blue">
+      <rect width="318" height="104" rx="10"/>
+    </clipPath>
+    <linearGradient id="bg-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C3CB5"/>
+      <stop offset="100%" stop-color="#042376"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4C85FF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#4C85FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .card-wrap {
+      animation: cardEnter 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.00s both;
+    }
+    .icon-float {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: iconFloat 4.2s ease-in-out 0.00s infinite;
+    }
+    .node-pulse {
+      animation: nodePulse 2.4s ease-in-out infinite;
+    }
+    .card-sheen {
+      animation: sheenSweep 7s ease-in-out 0.00s infinite;
+    }
+    @keyframes cardEnter {
+      0% { transform: translateY(4px); opacity: 0.94; }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+    @keyframes iconFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    @keyframes sheenSweep {
+      0%, 70% { transform: translateX(-340px); }
+      100% { transform: translateX(360px); }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+  </style>
+
+  <g transform="translate(4, 0)" clip-path="url(#card-clip-blue)" class="card-wrap">
+    <rect width="318" height="104" fill="url(#bg-blue)"/>
+
+    <!-- Icon ambient glow & orbital rings -->
+    <circle cx="258" cy="52" r="58" fill="url(#glow-blue)"/>
+    <circle cx="258" cy="52" r="34" fill="none" stroke="#FFFFFF"
+            stroke-width="0.9" stroke-opacity="0.18"/>
+    <circle cx="258" cy="52" r="46" fill="none" stroke="#FFFFFF"
+            stroke-width="0.8" stroke-opacity="0.18"/>
+    <ellipse cx="258" cy="52" rx="48" ry="18" transform="rotate(-18 258 52)"
+             fill="none" stroke="#FFFFFF" stroke-width="0.9" stroke-opacity="0.18"/>
+
+    <!-- Illustration -->
+    
+    <g class="icon-float">
+      <path d="M 258 24 L 281 33 L 281 52 C 281 67 270 77 258 82 C 246 77 235 67 235 52 L 235 33 Z"
+            fill="#1D5DF2" fill-opacity="0.72" stroke="#93C5FD" stroke-width="1.6"/>
+      <path d="M 258 29 L 276 36.5 L 276 52 C 276 64 267 72.5 258 76.5 C 249 72.5 240 64 240 52 L 240 36.5 Z"
+            fill="#0A2E8C" fill-opacity="0.45" stroke="#BFDBFE" stroke-width="0.9" stroke-opacity="0.7"/>
+      <text x="258" y="57" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+            font-size="14" font-weight="700" fill="#FFFFFF">&lt;/&gt;</text>
+    </g>
+
+    <!-- Text content -->
+    <text x="18" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10"
+          font-weight="700" letter-spacing="1.6" fill="#DCE7FF">BUILD →</text>
+    <text x="18" y="54" font-family="Georgia, 'Times New Roman', Times, serif" font-size="22" font-weight="700" fill="#FFFFFF">PatchGuard <tspan font-style="italic">AI</tspan></text>
+    <text x="18" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DCE7FF">Requirement-aware software</text>
+    <text x="18" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DCE7FF">verification</text>
+
+    <!-- Subtle periodic sheen -->
+    <rect x="-80" y="0" width="90" height="104" transform="skewX(-18)"
+          fill="url(#sheen-blue)" class="card-sheen"/>
+  </g>
+</svg>

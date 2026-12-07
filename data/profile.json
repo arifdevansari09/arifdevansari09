@@ -1,0 +1,117 @@
+{
+  "name": {
+    "first": "Arif",
+    "last": "Ansari",
+    "full": "Arif Ansari"
+  },
+  "github": {
+    "username": "arifdevansari09",
+    "profile_url": "https://github.com/arifdevansari09",
+    "repository": "arifdevansari09/arifdevansari09"
+  },
+  "contact": {
+    "email": "arifansaririsu@gmail.com",
+    "linkedin": ""
+  },
+  "hero": {
+    "role_label": "BACKEND DEVELOPER AT HEART",
+    "identity": "AI / ML ENGINEER • BACKEND DEVELOPER • BUILDER",
+    "tagline_lines": [
+      "Building scalable systems, exploring intelligent technologies,",
+      "and turning ideas into working products."
+    ],
+    "portrait_path": "assets/profile-photo.png"
+  },
+  "feature_cards": [
+    {
+      "id": "build",
+      "filename": "build-card.svg",
+      "theme": "blue",
+      "label": "BUILD →",
+      "title_main": "PatchGuard",
+      "title_accent": "AI",
+      "description_lines": [
+        "Requirement-aware software",
+        "verification"
+      ],
+      "url": ""
+    },
+    {
+      "id": "explore",
+      "filename": "explore-card.svg",
+      "theme": "red",
+      "label": "EXPLORE →",
+      "title_main": "AI / ML Projects",
+      "title_accent": "",
+      "description_lines": [
+        "Experiments, prototypes & ideas"
+      ],
+      "url": "https://github.com/arifdevansari09?tab=repositories"
+    },
+    {
+      "id": "learn",
+      "filename": "learn-card.svg",
+      "theme": "yellow",
+      "label": "LEARN →",
+      "title_main": "Learning in Public",
+      "title_accent": "",
+      "description_lines": [
+        "Python • Backend • AI/ML"
+      ],
+      "url": ""
+    }
+  ],
+  "skills": [
+    {
+      "id": "python",
+      "label": "Python",
+      "icon": "python",
+      "accent": "#3776AB"
+    },
+    {
+      "id": "fastapi",
+      "label": "FastAPI",
+      "icon": "fastapi",
+      "accent": "#009688"
+    },
+    {
+      "id": "sql",
+      "label": "SQL",
+      "icon": "sql",
+      "accent": "#2563EB"
+    },
+    {
+      "id": "docker",
+      "label": "Docker",
+      "icon": "docker",
+      "accent": "#2496ED"
+    },
+    {
+      "id": "linux",
+      "label": "Linux",
+      "icon": "linux",
+      "accent": "#E95420"
+    },
+    {
+      "id": "git",
+      "label": "Git",
+      "icon": "git",
+      "accent": "#F05032"
+    },
+    {
+      "id": "aws",
+      "label": "AWS",
+      "icon": "aws",
+      "accent": "#FF9900"
+    },
+    {
+      "id": "rest-apis",
+      "label": "REST APIs",
+      "icon": "api",
+      "accent": "#1847DE"
+    }
+  ],
+  "footer": {
+    "text": "CONNECT • COLLABORATE • BUILD"
+  }
+}

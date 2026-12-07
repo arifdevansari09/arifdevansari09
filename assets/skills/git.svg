@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="34"
+     viewBox="0 0 62 34" role="img" aria-label="Git">
+  <title>Git</title>
+  <rect x="0.5" y="0.5" width="61" height="33" rx="17"
+        fill="#FAF6EC" stroke="#DDD6C7" stroke-width="1"/>
+  
+      <rect x="13.5" y="11.5" width="11" height="11" rx="2" transform="rotate(45 19 17)" fill="#F05032"/>
+      <circle cx="17.5" cy="14.6" r="1.15" fill="#FFFFFF"/>
+      <circle cx="17.5" cy="19.6" r="1.15" fill="#FFFFFF"/>
+      <circle cx="21.2" cy="17.1" r="1.15" fill="#FFFFFF"/>
+      <path d="M 17.5 14.6 L 17.5 19.6 M 17.5 15.2 L 21.2 17.1" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="31" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5"
+        font-weight="600" fill="#18181F">Git</text>
+</svg>

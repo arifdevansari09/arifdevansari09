@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 980 32"
+     role="img" aria-label="CONNECT • COLLABORATE • BUILD">
+  <line x1="28" y1="16" x2="342" y2="16" stroke="#CFC8B8" stroke-width="1"/>
+  <rect x="348" y="3" width="284" height="26" rx="8" fill="#F7F3E9"/>
+  <text x="490" y="20" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="10.5" font-weight="600" letter-spacing="3.2" fill="#18181F">CONNECT • COLLABORATE • BUILD</text>
+  <line x1="638" y1="16" x2="952" y2="16" stroke="#CFC8B8" stroke-width="1"/>
+</svg>
