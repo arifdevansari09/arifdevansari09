@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/activity-card.svg?v=8" width="100%" alt="GitHub activity — monthly contributions, streak and busiest day">
+</p>
+
+<p align="center">
   <img src="assets/section-projects.svg?v=8" width="100%" alt="Featured Projects">
 </p>
 

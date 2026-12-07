@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 980 214"
+     role="img" aria-label="GitHub activity — the last 12 months">
+  <title>GitHub Activity — last 12 months (17 contributions)</title>
+  <style>
+    .bar { transform: scaleY(0); transform-box: fill-box; transform-origin: bottom;
+           animation: barGrow 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    @keyframes barGrow { to { transform: scaleY(1); } }
+    .fade { opacity: 0; animation: fadeIn 0.5s ease-out forwards; }
+    @keyframes fadeIn { to { opacity: 1; } }
+    .panel-ring { animation: panelRing 8s ease-in-out 1.2s infinite; }
+    @keyframes panelRing {
+      0%, 84%, 100% { stroke-opacity: 0; }
+      89% { stroke-opacity: 0.7; }
+      96% { stroke-opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transform: none !important; transition: none !important; } .fade { opacity: 1; } }
+  </style>
+
+  <rect x="0.5" y="0.5" width="979" height="213" rx="16"
+        fill="#F7F3E9" stroke="#1847DE" stroke-width="1"/>
+  <rect class="panel-ring" x="0.5" y="0.5" width="979" height="213" rx="16"
+        fill="none" stroke="#1847DE" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="4" height="14" rx="1" fill="#1847DE"/>
+  <text x="38" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700"
+        letter-spacing="2.4" fill="#18181F">THE LAST 12 MONTHS ON GITHUB</text>
+  <text x="956" y="29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600"
+        letter-spacing="0.6" fill="#55555C">GITHUB STATS</text>
+
+  <!-- Headline total -->
+  <text class="fade" x="24" y="112" font-family="Georgia, 'Times New Roman', Times, serif" font-size="46" font-weight="700" fill="#18181F">17<tspan font-size="17" fill="#777777"> contributions</tspan></text>
+
+  <!-- Monthly bars -->
+  <line x1="24" y1="196" x2="585" y2="196" stroke="#E5DEC9" stroke-width="1"/>
+  <rect class="bar" x="33.9" y="193.5" width="27" height="2.5" rx="3" fill="#E7DFCC" style="animation-delay: 0.90s"/>
+  <text x="47.4" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#777777">Jan</text>
+  <rect class="bar" x="80.6" y="164.3" width="27" height="31.7" rx="3" fill="#1847DE" style="animation-delay: 0.96s"/>
+  <text x="94.1" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#777777">Feb</text>
+  <rect class="bar" x="127.4" y="185.4" width="27" height="10.6" rx="3" fill="#1847DE" style="animation-delay: 1.02s"/>
+  <text x="140.9" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#777777">Mar</text>
+  <rect class="bar" x="174.1" y="193.5" width="27" height="2.5" rx="3" fill="#E7DFCC" style="animation-delay: 1.08s"/>
+  <text x="187.6" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#777777">Apr</text>
+  <rect class="bar" x="220.9" y="193.5" width="27" height="2.5" rx="3" fill="#E7DFCC" style="animation-delay: 1.14s"/>
+  <text x="234.4" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#777777">May</text>
+  <rect class="bar" x="267.6" y="193.5" width="27" height="2.5" rx="3" fill="#E7DFCC" style="animation-delay: 1.20s"/>
+  <text x="281.1" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#777777">Jun</text>
+  <rect class="bar" x="314.4" y="193.5" width="27" height="2.5" rx="3" fill="#E7DFCC" style="animation-delay: 1.26s"/>
+  <text x="327.9" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#777777">Jul</text>
+  <rect class="bar" x="361.1" y="193.5" width="27" height="2.5" rx="3" fill="#E7DFCC" style="animation-delay: 1.32s"/>
+  <text x="374.6" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#777777">Aug</text>
+  <rect class="bar" x="407.9" y="193.5" width="27" height="2.5" rx="3" fill="#E7DFCC" style="animation-delay: 1.38s"/>
+  <text x="421.4" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#777777">Sep</text>
+  <rect class="bar" x="454.6" y="193.5" width="27" height="2.5" rx="3" fill="#E7DFCC" style="animation-delay: 1.44s"/>
+  <text x="468.1" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#777777">Oct</text>
+  <rect class="bar" x="501.4" y="132.6" width="27" height="63.4" rx="3" fill="#1847DE" style="animation-delay: 1.50s"/>
+  <text x="514.9" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#777777">Nov</text>
+  <rect class="bar" x="548.1" y="122.0" width="27" height="74.0" rx="3" fill="#133CC7" style="animation-delay: 1.56s"/>
+  <text x="561.6" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#777777">Dec</text>
+
+  <!-- Stats column -->
+  <line x1="592" y1="64" x2="592" y2="196" stroke="#E5DEC9" stroke-width="1"/>
+  <text class="fade" x="612" y="86" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-weight="700" fill="#18181F" style="animation-delay: 0.7s">1</text>
+  <text class="fade" x="612" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#777777" style="animation-delay: 0.75s">current streak (days)</text>
+  <line x1="612" y1="108" x2="956" y2="108" stroke="#E5DEC9" stroke-width="1"/>
+  <text class="fade" x="612" y="134" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-weight="700" fill="#18181F" style="animation-delay: 0.8s">6 / 366</text>
+  <text class="fade" x="612" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#777777" style="animation-delay: 0.8500000000000001s">days with a commit</text>
+  <line x1="612" y1="154" x2="956" y2="154" stroke="#E5DEC9" stroke-width="1"/>
+  <text class="fade" x="612" y="182" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-weight="700" fill="#18181F" style="animation-delay: 0.9s">7</text>
+  <text class="fade" x="612" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#777777" style="animation-delay: 0.9500000000000001s">busiest day · Dec 6</text>
+</svg>
