@@ -25,6 +25,10 @@
 <!-- PROJECTS:END -->
 
 <p align="center">
+  <img src="assets/section-tech-stack.svg" width="100%" alt="Tech Stack">
+</p>
+
+<p align="center">
   <img src="assets/skills.svg" width="100%" alt="Skills — Python, FastAPI, SQL, Docker, Linux, Git, AWS, REST APIs">
 </p>
 

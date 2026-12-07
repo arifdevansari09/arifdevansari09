@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 980 44"
+     role="img" aria-label="Tech Stack — 6 domains, 34 skills">
+  <title>Tech Stack — 6 domains, 34 skills</title>
+  <rect x="14" y="12" width="9" height="9" rx="1" fill="#1847DE"/>
+  <text x="30" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="15" font-weight="700" letter-spacing="1.2" fill="#18181F">TECH STACK</text>
+  <text x="966" y="21" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+        font-size="10.5" fill="#6F6858">RESUME · 6 DOMAINS · 34 SKILLS</text>
+  <line x1="14" y1="36" x2="966" y2="36" stroke="#E5DEC9" stroke-width="1"/>
+</svg>
