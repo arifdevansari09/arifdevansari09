@@ -229,9 +229,9 @@ for (const d of days) {
 }
 const maxMonth = months.reduce((mx, m) => Math.max(mx, m.count), 0) || 1;
 
-const AW = 980, AH = 214;
+const AW = 980, AH = 240;
 const BX0 = 24, BX1 = 585;
-const BASE_Y = 196, BAR_TOP = 122, BAR_W = 27;
+const BASE_Y = 218, BAR_TOP = 138, BAR_W = 29;
 const SLOT = (BX1 - BX0) / months.length;
 const bars = months.map((m, n) => {
   const active = m.count > 0;
@@ -241,11 +241,11 @@ const bars = months.map((m, n) => {
   const fill = active ? (n === months.length - 1 ? '#133CC7' : '#1847DE') : '#E7DFCC';
   const delay = (0.9 + n * 0.06).toFixed(2);
   return `<rect class="bar" x="${x}" y="${y}" width="${BAR_W}" height="${h.toFixed(1)}" rx="3" fill="${fill}" style="animation-delay: ${delay}s"/>
-  <text x="${(BX0 + n * SLOT + SLOT / 2).toFixed(1)}" y="208" text-anchor="middle" ${font} font-size="10" fill="#777777">${m.label}</text>`;
+  <text x="${(BX0 + n * SLOT + SLOT / 2).toFixed(1)}" y="230" text-anchor="middle" ${font} font-size="10.5" fill="#777777">${m.label}</text>`;
 }).join('\n  ');
 
-const statRow = (value, label, y, delay) => `<text class="fade" x="612" y="${y}" ${serif} font-size="24" font-weight="700" fill="#18181F" style="animation-delay: ${delay}s">${value}</text>
-  <text class="fade" x="612" y="${y + 16}" ${font} font-size="10.5" fill="#777777" style="animation-delay: ${delay + 0.05}s">${label}</text>`;
+const statRow = (value, label, y, delay) => `<text class="fade" x="612" y="${y}" ${serif} font-size="26" font-weight="700" fill="#18181F" style="animation-delay: ${delay}s">${value}</text>
+  <text class="fade" x="612" y="${y + 17}" ${font} font-size="11" fill="#777777" style="animation-delay: ${delay + 0.05}s">${label}</text>`;
 
 const activitySvg = `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 ${AW} ${AH}"
      role="img" aria-label="GitHub activity — the last 12 months">
@@ -278,19 +278,19 @@ const activitySvg = `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBo
         letter-spacing="0.6" fill="#55555C">GITHUB STATS</text>
 
   <!-- Headline total -->
-  <text class="fade" x="24" y="112" ${serif} font-size="46" font-weight="700" fill="#18181F">${fmt(total)}<tspan font-size="17" fill="#777777"> contributions</tspan></text>
+  <text class="fade" x="24" y="118" ${serif} font-size="50" font-weight="700" fill="#18181F">${fmt(total)}<tspan font-size="18" fill="#777777"> contributions</tspan></text>
 
   <!-- Monthly bars -->
   <line x1="${BX0}" y1="${BASE_Y}" x2="${BX1}" y2="${BASE_Y}" stroke="#E5DEC9" stroke-width="1"/>
   ${bars}
 
   <!-- Stats column -->
-  <line x1="592" y1="64" x2="592" y2="${BASE_Y}" stroke="#E5DEC9" stroke-width="1"/>
-  ${statRow(fmt(current), 'current streak (days)', 86, 0.7)}
-  <line x1="612" y1="108" x2="956" y2="108" stroke="#E5DEC9" stroke-width="1"/>
-  ${statRow(`${fmt(activeDays)} / ${days.length}`, 'days with a commit', 134, 0.8)}
-  <line x1="612" y1="154" x2="956" y2="154" stroke="#E5DEC9" stroke-width="1"/>
-  ${statRow(fmt(busiest.count), `busiest day · ${busiestLabel}`, 182, 0.9)}
+  <line x1="592" y1="64" x2="592" y2="232" stroke="#E5DEC9" stroke-width="1"/>
+  ${statRow(fmt(current), 'current streak (days)', 88, 0.7)}
+  <line x1="612" y1="120" x2="956" y2="120" stroke="#E5DEC9" stroke-width="1"/>
+  ${statRow(`${fmt(activeDays)} / ${days.length}`, 'days with a commit', 146, 0.8)}
+  <line x1="612" y1="178" x2="956" y2="178" stroke="#E5DEC9" stroke-width="1"/>
+  ${statRow(fmt(busiest.count), `busiest day · ${busiestLabel}`, 204, 0.9)}
 </svg>
 `;
 
