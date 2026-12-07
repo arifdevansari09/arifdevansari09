@@ -213,6 +213,6 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 $
 </svg>
 `;
 
-const out = path.join(ROOT, 'assets', 'contributions.svg');
+const out = path.join(ROOT, 'assets', 'activity-heatmap.svg');
 fs.writeFileSync(out, svg);
-console.log(`contributions.svg: ${fmt(total)} total, ${activeDays}/${days.length} days, streak ${current} (longest ${longest}), busiest ${fmt(busiest.count)} on ${busiestLabel}, ${cols.length} weeks, ${W}x${H}`);
+console.log(`activity-heatmap.svg: ${fmt(total)} total, ${activeDays}/${days.length} days, streak ${current} (longest ${longest}), busiest ${fmt(busiest.count)} on ${busiestLabel}, ${cols.length} weeks, ${W}x${H}`);

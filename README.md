@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/contributions.svg?v=7" width="100%" alt="GitHub contributions — last 12 months">
+  <img src="assets/activity-heatmap.svg" width="100%" alt="GitHub contributions — last 12 months">
 </p>
 
 <p align="center">
