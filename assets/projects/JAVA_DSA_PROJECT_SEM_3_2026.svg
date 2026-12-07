@@ -2,10 +2,11 @@
      role="img" aria-label="Inventory Management (JAVA SPRING BOOT)">
   <title>Inventory Management — JAVA SPRING BOOT</title>
   <style>
-    .proj-card { animation: projIn 0.55s ease-out 0.10s both; }
+    .proj-card { animation: projIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.10s both; }
     @keyframes projIn {
-      0% { transform: translateY(3px); opacity: 0.95; }
-      100% { transform: translateY(0); opacity: 1; }
+      0% { transform: translateY(3px); opacity: 0.95; filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
+      55% { transform: translateY(0); opacity: 1; filter: drop-shadow(0 0 14px rgba(24,71,222,0.45)); }
+      100% { transform: translateY(0); opacity: 1; filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
     }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>

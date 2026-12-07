@@ -51,10 +51,11 @@ fs.writeFileSync(path.join(ROOT, 'assets', 'skills.svg'), `<svg xmlns="http://ww
      role="img" aria-label="Skills — ${xmlEsc(labels)}">
   <title>Skills — ${xmlEsc(labels)}</title>
   <style>
-    .tile-in { animation: tileIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .tile-in { animation: tileIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) both; }
     @keyframes tileIn {
-      0% { opacity: 0; transform: translateY(5px); }
-      100% { opacity: 1; transform: translateY(0); }
+      0% { opacity: 0; transform: translateY(5px); filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
+      55% { opacity: 1; transform: translateY(0); filter: drop-shadow(0 0 9px rgba(24,71,222,0.55)); }
+      100% { opacity: 1; transform: translateY(0); filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
     }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>

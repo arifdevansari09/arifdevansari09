@@ -103,10 +103,11 @@ function cardSvg({ title, tag, lines, icon, index, repo }) {
      role="img" aria-label="${xmlEsc(label)}">
   <title>${xmlEsc(title)} — ${xmlEsc(tag)}</title>
   <style>
-    .proj-card { animation: projIn 0.55s ease-out ${delay}s both; }
+    .proj-card { animation: projIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) ${delay}s both; }
     @keyframes projIn {
-      0% { transform: translateY(3px); opacity: 0.95; }
-      100% { transform: translateY(0); opacity: 1; }
+      0% { transform: translateY(3px); opacity: 0.95; filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
+      55% { transform: translateY(0); opacity: 1; filter: drop-shadow(0 0 14px rgba(24,71,222,0.45)); }
+      100% { transform: translateY(0); opacity: 1; filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
     }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>

@@ -124,10 +124,16 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 $
       0% { transform: scaleY(0.72); opacity: 0.75; }
       100% { transform: scaleY(1); opacity: 1; }
     }
+    .panel-glow { animation: panelGlow 1.1s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    @keyframes panelGlow {
+      0% { filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
+      45% { filter: drop-shadow(0 0 18px rgba(24,71,222,0.35)); }
+      100% { filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
+    }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
   </style>
 
-  <rect x="0.5" y="0.5" width="979" height="339" rx="16"
+  <rect class="panel-glow" x="0.5" y="0.5" width="979" height="339" rx="16"
         fill="#F7F3E9" stroke="#E5DEC9" stroke-width="1"/>
 
   <!-- Kicker -->

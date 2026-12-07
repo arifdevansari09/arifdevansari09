@@ -7,15 +7,17 @@
     </clipPath>
   </defs>
   <style>
-    .card-in { animation: cardIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .card-in { animation: cardIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both; }
     @keyframes cardIn {
-      0% { transform: translateY(3px); opacity: 0.96; }
-      100% { transform: translateY(0); opacity: 1; }
+      0% { transform: translateY(3px); opacity: 0.96; filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
+      55% { transform: translateY(0); opacity: 1; filter: drop-shadow(0 0 14px rgba(24,71,222,0.5)); }
+      100% { transform: translateY(0); opacity: 1; filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
     }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
 
-  <g clip-path="url(#card-clip-learn)" class="card-in">
+  <g class="card-in">
+  <g clip-path="url(#card-clip-learn)">
     <rect x="4" width="318" height="158" fill="#E5AC1F"/>
     <rect x="4.5" y="0.5" width="317" height="157" rx="11.5"
           fill="none" stroke="#18181F" stroke-opacity="0.14"/>
@@ -42,6 +44,7 @@
       <path d="M24 11 V38"/>
       <path d="M12 17 C15.5 15.8 18.5 16 21 17.4 M12 23 C15.5 21.8 18.5 22 21 23.4
                M27 17.4 C29.5 16 32.5 15.8 36 17 M27 23.4 C29.5 22 32.5 21.8 36 23"/>
+    </g>
     </g>
   </g>
 </svg>
