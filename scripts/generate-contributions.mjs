@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Generates assets/contributions.svg — a large GitHub-style contribution
-// heatmap (53 weeks x 7 days) in the profile's cream/blue palette, with a
-// little snake that crawls through the grid on a loop.
+// heatmap (two stacked half-year blocks) in the profile's cream/blue palette,
+// with a little snake that crawls through the grid on a loop.
 // Run daily by .github/workflows/update-profile.yml so it always shows fresh data.
 
 import fs from 'node:fs';
@@ -75,17 +75,30 @@ const b = busiest.date ? new Date(`${busiest.date}T00:00:00Z`) : null;
 const busiestLabel = b ? `${MONTHS[b.getUTCMonth()]} ${b.getUTCDate()}` : '—';
 
 // ---------- render ----------
-const W = 980, H = 198;
-const X0 = 24, Y0 = 64;
-const CELL = 14.6, COL_PITCH = 17.6, ROW_PITCH = 16.8;
-const ROWS = 7;
+// The year is split into two ~half-year blocks stacked vertically so each
+// square can be about twice as large at the same 980px canvas width.
+const W = 980;
+const WEEK_COLS = 53;
+const BLOCK_A_COLS = 27;
+const BLOCK_B_COLS = WEEK_COLS - BLOCK_A_COLS;
+
+const X0 = 24;
+const CELL = 30.5, COL_PITCH = 35, ROW_PITCH = 32.5;
+const Y0A = 66, Y0B = 318;
+const LABEL_YA = 58, LABEL_YB = 310;
+const BLOCK_H = 6 * ROW_PITCH + CELL; // 225.5
+const H = Math.round(Y0B + BLOCK_H + 18); // 562
 const LEVELS = ['#EAE4D7', '#C7D7FB', '#86AAFA', '#3A6AF0', '#133CC7'];
 const font = `font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"`;
 const mono = `font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"`;
 
 const level = (count) => (count === 0 ? 0 : Math.max(1, Math.ceil((count / maxCount) * 4)));
-const cx = (col) => (X0 + col * COL_PITCH + CELL / 2).toFixed(1);
-const cy = (row) => (Y0 + row * ROW_PITCH + CELL / 2).toFixed(1);
+const weekBlock = (col) => (col < BLOCK_A_COLS ? { x: col, y0: Y0A } : { x: col - BLOCK_A_COLS, y0: Y0B });
+const cellX = (col) => {
+  const { x } = weekBlock(col);
+  return X0 + x * COL_PITCH + CELL / 2;
+};
+const cellY = (row, y0) => y0 + row * ROW_PITCH + CELL / 2;
 
 // Group cells into week columns; each column fades in as a wave.
 const cols = [];
@@ -93,43 +106,54 @@ for (let idx = 0; idx < days.length; idx++) {
   const col = Math.floor(idx / 7);
   const row = idx % 7;
   const day = days[idx];
-  const x = (X0 + col * COL_PITCH).toFixed(1);
-  const y = (Y0 + row * ROW_PITCH).toFixed(1);
+  const { x, y0 } = weekBlock(col);
+  const px = (X0 + x * COL_PITCH).toFixed(1);
+  const py = (y0 + row * ROW_PITCH).toFixed(1);
   (cols[col] ||= []).push(
-    `<rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="2.6" fill="${LEVELS[level(day.count)]}"/>`,
+    `<rect x="${px}" y="${py}" width="${CELL}" height="${CELL}" rx="5.5" fill="${LEVELS[level(day.count)]}"/>`,
   );
 }
 const cells = cols.map((rects, col) =>
   `<g class="col-wave" style="animation-delay: ${(0.03 + col * 0.015).toFixed(3)}s">${rects.join('')}</g>`,
 ).join('\n    ');
 
-// Month labels sit at the column where each month starts.
+// Month labels sit at the week column where each month starts.
+const labelFor = (x, y, text) =>
+  `<text x="${x.toFixed(1)}" y="${y}" ${font} font-size="11" fill="#777777">${text}</text>`;
 const labels = [];
-let prevX = -Infinity;
+const prevX = { A: -Infinity, B: -Infinity };
 for (let cur = new Date(Date.UTC(start.getUTCFullYear(), start.getUTCMonth(), 1)); iso(cur) <= todayISO; cur.setUTCMonth(cur.getUTCMonth() + 1)) {
   const firstOfMonth = new Date(Math.max(cur.getTime(), start.getTime()));
   const offsetDays = Math.round((firstOfMonth - start) / 86400000);
   const col = Math.floor(offsetDays / 7);
-  const x = X0 + col * COL_PITCH;
-  if (x < prevX + 34) continue;
-  prevX = x;
-  labels.push(`<text x="${x.toFixed(1)}" y="56" ${font} font-size="10.5" fill="#777777">${MONTHS[cur.getUTCMonth()]}</text>`);
+  const block = col < BLOCK_A_COLS ? 'A' : 'B';
+  const x = X0 + (block === 'A' ? col : col - BLOCK_A_COLS) * COL_PITCH;
+  if (x < prevX[block] + 52) continue;
+  prevX[block] = x;
+  labels.push(labelFor(x, block === 'A' ? LABEL_YA : LABEL_YB, MONTHS[cur.getUTCMonth()]));
 }
 
-// Snake path: serpentine through every week column, row by row.
-const lastCol = cols.length - 1;
-let snakePath = `M ${cx(0)} ${cy(0)}`;
-for (let row = 0; row < ROWS; row++) {
-  const endCol = row % 2 === 0 ? lastCol : 0;
-  snakePath += ` L ${cx(endCol)} ${cy(row)}`;
-  if (row < ROWS - 1) snakePath += ` L ${cx(endCol)} ${cy(row + 1)}`;
+// Snake path: serpentine through block A, drop into block B, serpentine again.
+const lastA = BLOCK_A_COLS - 1;
+const lastB = BLOCK_B_COLS - 1;
+let snakePath = `M ${cellX(0)} ${cellY(0, Y0A)}`;
+for (let row = 0; row < 7; row++) {
+  const endCol = row % 2 === 0 ? lastA : 0;
+  snakePath += ` L ${cellX(endCol)} ${cellY(row, Y0A)}`;
+  if (row < 6) snakePath += ` L ${cellX(endCol)} ${cellY(row + 1, Y0A)}`;
+}
+snakePath += ` L ${cellX(BLOCK_A_COLS + lastB)} ${cellY(0, Y0B)}`;
+for (let row = 0; row < 7; row++) {
+  const endCol = row % 2 === 0 ? BLOCK_A_COLS : BLOCK_A_COLS + lastB;
+  snakePath += ` L ${cellX(endCol)} ${cellY(row, Y0B)}`;
+  if (row < 6) snakePath += ` L ${cellX(endCol)} ${cellY(row + 1, Y0B)}`;
 }
 
 const SNAKE_DUR = '45s';
 const snakeSegs = [0.12, 0.24, 0.36, 0.48, 0.6]
   .map((t, n) => `<g class="snake-seg">
       <animateMotion dur="${SNAKE_DUR}" begin="-${t}s" repeatCount="indefinite" path="${snakePath}"/>
-      <rect x="-4" y="-4" width="8" height="8" rx="2.2" fill="#1847DE" opacity="${(0.62 - n * 0.11).toFixed(2)}"/>
+      <rect x="-8" y="-8" width="16" height="16" rx="4.5" fill="#1847DE" opacity="${(0.62 - n * 0.11).toFixed(2)}"/>
     </g>`)
   .join('\n    ');
 
@@ -181,8 +205,8 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 $
   <g>
     <g class="snake-head">
       <animateMotion dur="${SNAKE_DUR}" repeatCount="indefinite" path="${snakePath}"/>
-      <rect x="-7" y="-7" width="14" height="14" rx="4" fill="#1847DE" opacity="0.18"/>
-      <rect x="-4.8" y="-4.8" width="9.6" height="9.6" rx="2.6" fill="#1847DE" stroke="#F7F3E9" stroke-width="1.4"/>
+      <rect x="-13" y="-13" width="26" height="26" rx="7" fill="#1847DE" opacity="0.16"/>
+      <rect x="-9.5" y="-9.5" width="19" height="19" rx="5" fill="#1847DE" stroke="#F7F3E9" stroke-width="2"/>
     </g>
     ${snakeSegs}
   </g>
@@ -191,4 +215,4 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 $
 
 const out = path.join(ROOT, 'assets', 'contributions.svg');
 fs.writeFileSync(out, svg);
-console.log(`contributions.svg: ${fmt(total)} total, ${activeDays}/${days.length} days, streak ${current} (longest ${longest}), busiest ${fmt(busiest.count)} on ${busiestLabel}, ${cols.length} weeks`);
+console.log(`contributions.svg: ${fmt(total)} total, ${activeDays}/${days.length} days, streak ${current} (longest ${longest}), busiest ${fmt(busiest.count)} on ${busiestLabel}, ${cols.length} weeks, ${W}x${H}`);
