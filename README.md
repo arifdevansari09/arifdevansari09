@@ -33,5 +33,9 @@
 </p>
 
 <p align="center">
+  <img src="assets/section-contact.svg" width="100%" alt="Contact">
+</p>
+
+<p align="center">
   <a href="mailto:arifansaririsu@gmail.com"><img src="assets/connect/email.svg" height="34" alt="Email — arifansaririsu@gmail.com"></a> <a href="https://www.linkedin.com/in/arif-ansari-016298446"><img src="assets/connect/linkedin.svg" height="34" alt="LinkedIn — arif-ansari-016298446"></a> <a href="https://www.instagram.com/parinda_00_1"><img src="assets/connect/instagram.svg" height="34" alt="Instagram — @parinda_00_1"></a>
 </p>
