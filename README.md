@@ -27,7 +27,7 @@
   <a href="https://github.com/arifdevansari09/cosmic-compass"><img src="assets/projects/cosmic-compass.svg?v=8" width="49.5%" alt="Cosmic Watch — TYPESCRIPT"></a><a href="https://github.com/arifdevansari09/emerald-design-studio"><img src="assets/projects/emerald-design-studio.svg?v=8" width="49.5%" alt="Emerald Design Studio — TYPESCRIPT"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/arifdevansari09/Promt_Wars_Rungta_2026"><img src="assets/projects/Promt_Wars_Rungta_2026.svg?v=8" width="49.5%" alt="Promt Wars Rungta 2026 — TYPESCRIPT"></a>
+  <a href="https://github.com/arifdevansari09/Ru-26-02883"><img src="assets/projects/Ru-26-02883.svg?v=8" width="49.5%" alt="Ru 26 02883 — PYTHON"></a><a href="https://github.com/arifdevansari09/Promt_Wars_Rungta_2026"><img src="assets/projects/Promt_Wars_Rungta_2026.svg?v=8" width="49.5%" alt="Promt Wars Rungta 2026 — TYPESCRIPT"></a>
 </p>
 <!-- PROJECTS:END -->
 

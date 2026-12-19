@@ -2,13 +2,13 @@
      role="img" aria-label="Promt Wars Rungta 2026 (TYPESCRIPT)">
   <title>Promt Wars Rungta 2026 — TYPESCRIPT</title>
   <style>
-    .proj-card { animation: projIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.40s both; }
+    .proj-card { animation: projIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.50s both; }
     @keyframes projIn {
       0% { transform: translateY(3px); opacity: 0.95; filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
       55% { transform: translateY(0); opacity: 1; filter: drop-shadow(0 0 14px rgba(24,71,222,0.45)); }
       100% { transform: translateY(0); opacity: 1; filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
     }
-    .proj-pulse { animation: hoverPulse 6.5s ease-in-out 2.40s infinite; }
+    .proj-pulse { animation: hoverPulse 6.5s ease-in-out 2.90s infinite; }
     @keyframes hoverPulse {
       0%, 82%, 100% { transform: translateY(0); filter: drop-shadow(0 0 0 rgba(24,71,222,0)); }
       87% { transform: translateY(-4px); filter: drop-shadow(0 8px 16px rgba(24,71,222,0.45)); }
@@ -44,7 +44,7 @@
 
     <!-- Footer meta + arrow -->
     <line x1="28" y1="124" x2="452" y2="124" stroke="#E5DEC9" stroke-width="1"/>
-    <text x="28" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="0.5" fill="#A09A88">05 — PROMT_WARS_RUNGTA_2026</text>
+    <text x="28" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="0.5" fill="#A09A88">06 — PROMT_WARS_RUNGTA_2026</text>
     <path d="M 435 147 L 449 133 M 437.5 133 H 449 V 144.5"
           fill="none" stroke="#1847DE" stroke-width="1.7"
           stroke-linecap="round" stroke-linejoin="round"/>
